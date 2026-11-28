@@ -1,54 +1,54 @@
 == shot 1 fit
-+ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#217) uid=10192
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#229) uid=10192
       layerStack=   0, z=       -2, pos=(0,896), size=(   0,   0), crop=[  0,   0, 640, 360], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=1, dataspace=BT709 sRGB Full range, defaultPixelFormat=Unknown/None, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.69, 0.00][0.00, 1.69]
       activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#218) uid=10192
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#230) uid=10192
       layerStack=   0, z=        0, pos=(0,896), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=1, invalidate=0, dataspace=BT601_525 SMPTE_170M Limited range, defaultPixelFormat=Unknown 0x000023, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000102, tr=[1.69, 0.00][0.00, 1.69]
-      activeBuffer=[ 640x 360:4196659,Unknown 0x000023], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={dequeueTime:651978290155, 9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#197) uid=10192
+      activeBuffer=[ 640x 360:4196659,Unknown 0x000023], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, dequeueTime:146709705652}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#209) uid=10192
       layerStack=   0, z=       -1, pos=(0,0), size=(   0,   0), crop=[  0,   0, 1080, 2400], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=1, dataspace=BT709 sRGB Full range, defaultPixelFormat=Unknown/None, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[0.00, 0.00][0.00, 0.00]
       activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#198) uid=10192
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#210) uid=10192
       layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=RGBA_8888, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000500, tr=[0.00, 0.00][0.00, 0.00]
-      activeBuffer=[1080x2400:2816,RGBA_8888], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={dequeueTime:652316496744, 9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (com.innocent.media/com.innocent.media.MainActivity#193) uid=10192
+      activeBuffer=[1080x2400:2816,RGBA_8888], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={dequeueTime:135659159865, 9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (com.innocent.media/com.innocent.media.MainActivity#205) uid=10192
       layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=RGBA_8888, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000100, tr=[0.00, 0.00][0.00, 0.00]
-      activeBuffer=[1080x2400:2816,RGBA_8888], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={dequeueTime:638986569253, windowType:1, 9:4bytes, ownerUID:10192, ownerPID:8177}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (Bounds for - com.innocent.media/com.innocent.media.MainActivity#196) uid=10192
+      activeBuffer=[1080x2400:2816,RGBA_8888], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={dequeueTime:131135171203, windowType:1, 9:4bytes, ownerPID:6625, ownerUID:10192}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Bounds for - com.innocent.media/com.innocent.media.MainActivity#208) uid=10192
       layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0, 1080, 2400], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=1, dataspace=BT709 sRGB Full range, defaultPixelFormat=Unknown/None, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[0.00, 0.00][0.00, 0.00]
-== shot 2 night
-+ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#217) uid=10192
+== shot 2 controls
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#229) uid=10192
       layerStack=   0, z=       -2, pos=(0,896), size=(   0,   0), crop=[  0,   0, 640, 360], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=1, dataspace=BT709 sRGB Full range, defaultPixelFormat=Unknown/None, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.69, 0.00][0.00, 1.69]
       activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#218) uid=10192
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#230) uid=10192
       layerStack=   0, z=        0, pos=(0,896), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=1, invalidate=0, dataspace=BT601_525 SMPTE_170M Limited range, defaultPixelFormat=Unknown 0x000023, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000102, tr=[1.69, 0.00][0.00, 1.69]
-      activeBuffer=[ 640x 360:4196659,Unknown 0x000023], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, dequeueTime:657015190293}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#197) uid=10192
+      activeBuffer=[ 640x 360:4196659,Unknown 0x000023], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, dequeueTime:154453613904}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#209) uid=10192
       layerStack=   0, z=       -1, pos=(0,0), size=(   0,   0), crop=[  0,   0, 1080, 2400], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=1, dataspace=BT709 sRGB Full range, defaultPixelFormat=Unknown/None, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[0.00, 0.00][0.00, 0.00]
       activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#198) uid=10192
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#210) uid=10192
       layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=RGBA_8888, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000500, tr=[0.00, 0.00][0.00, 0.00]
-      activeBuffer=[1080x2400:2816,RGBA_8888], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={dequeueTime:652316496744, 9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (com.innocent.media/com.innocent.media.MainActivity#193) uid=10192
+      activeBuffer=[1080x2400:2816,RGBA_8888], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={dequeueTime:155090422905, 9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (com.innocent.media/com.innocent.media.MainActivity#205) uid=10192
       layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=RGBA_8888, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000100, tr=[0.00, 0.00][0.00, 0.00]
-      activeBuffer=[1080x2400:2816,RGBA_8888], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={ownerUID:10192, ownerPID:8177, dequeueTime:638986569253, windowType:1, 9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (Bounds for - com.innocent.media/com.innocent.media.MainActivity#196) uid=10192
+      activeBuffer=[1080x2400:2816,RGBA_8888], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, windowType:1, dequeueTime:131135171203, ownerPID:6625, ownerUID:10192}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Bounds for - com.innocent.media/com.innocent.media.MainActivity#208) uid=10192
       layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0, 1080, 2400], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=1, dataspace=BT709 sRGB Full range, defaultPixelFormat=Unknown/None, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[0.00, 0.00][0.00, 0.00]
-== shot 3 fit_after
-+ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#217) uid=10192
+== shot 3 dialog
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#229) uid=10192
       layerStack=   0, z=       -2, pos=(0,896), size=(   0,   0), crop=[  0,   0, 640, 360], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=1, dataspace=BT709 sRGB Full range, defaultPixelFormat=Unknown/None, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.69, 0.00][0.00, 1.69]
       activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#218) uid=10192
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#230) uid=10192
       layerStack=   0, z=        0, pos=(0,896), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=1, invalidate=0, dataspace=BT601_525 SMPTE_170M Limited range, defaultPixelFormat=Unknown 0x000023, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000102, tr=[1.69, 0.00][0.00, 1.69]
-      activeBuffer=[ 640x 360:4196659,Unknown 0x000023], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={dequeueTime:663426599341, 9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#197) uid=10192
+      activeBuffer=[ 640x 360:4196659,Unknown 0x000023], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, dequeueTime:167071070597}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#209) uid=10192
       layerStack=   0, z=       -1, pos=(0,0), size=(   0,   0), crop=[  0,   0, 1080, 2400], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=1, dataspace=BT709 sRGB Full range, defaultPixelFormat=Unknown/None, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[0.00, 0.00][0.00, 0.00]
       activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#198) uid=10192
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#210) uid=10192
       layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=RGBA_8888, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000500, tr=[0.00, 0.00][0.00, 0.00]
-      activeBuffer=[1080x2400:2816,RGBA_8888], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={dequeueTime:659848155511, 9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (com.innocent.media/com.innocent.media.MainActivity#193) uid=10192
+      activeBuffer=[1080x2400:2816,RGBA_8888], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, dequeueTime:157590692535}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (com.innocent.media/com.innocent.media.MainActivity#205) uid=10192
       layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=RGBA_8888, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000100, tr=[0.00, 0.00][0.00, 0.00]
-      activeBuffer=[1080x2400:2816,RGBA_8888], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, ownerUID:10192, ownerPID:8177, dequeueTime:638986569253, windowType:1}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (Bounds for - com.innocent.media/com.innocent.media.MainActivity#196) uid=10192
+      activeBuffer=[1080x2400:2816,RGBA_8888], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={ownerPID:6625, ownerUID:10192, dequeueTime:131135171203, windowType:1, 9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Bounds for - com.innocent.media/com.innocent.media.MainActivity#208) uid=10192
       layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0, 1080, 2400], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=1, dataspace=BT709 sRGB Full range, defaultPixelFormat=Unknown/None, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[0.00, 0.00][0.00, 0.00]
