@@ -1033,6 +1033,17 @@ for flow in $FLOWS; do
           adb exec-out screencap -p > "$OUT/shots/9_p1_$(printf %02d "$shots_taken")_${name:-x}.png" 2>/dev/null || true
           # The app's plan waits for this before it changes the screen.
           adb shell "echo $shots_taken > $d/lab_shot_ack" >/dev/null 2>&1 || true
+          # What the display composes then (SurfaceFlinger's output layers,
+          # and the windows): a screencap that reads the same whatever the
+          # app shows (P1-E10) is checked against this. The app waits.
+          { echo "== shot ${shots_taken} ${name:-x}"
+            adb shell dumpsys SurfaceFlinger 2>/dev/null | tr -d '\r' \
+              | grep -E 'Output Layer|^Display .*HWC layers|HWC layers:|^ [A-Za-z].*#[0-9]+$' | head -14
+            adb shell dumpsys window windows 2>/dev/null | tr -d '\r' \
+              | grep -E 'mCurrentFocus|mFocusedApp|Window #[0-9]+ Window\{' | head -10
+          } >> "$OUT/smooth_layers_shots.txt" 2>/dev/null || true
+          # The app's plan waits for this before it changes the screen.
+          adb shell "echo $shots_taken > $d/lab_shot_ack" >/dev/null 2>&1 || true
           # The display's layers, as text, for the first three shots only:
           # a dumpsys takes seconds on the emulator, and P1-E8's shots fell
           # behind their steps one dump at a time.

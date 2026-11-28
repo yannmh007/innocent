@@ -255,8 +255,9 @@ class SmoothLab {
         if (p.length == 2 && p[0] == 'do') {
           final done = await act?.call(p[1]) ?? 'no player';
           PlaybackLog.add('LAB do ${p[1]}: $done');
-          // The film's surface follows (a move waits for a first frame).
-          await _wait(2500);
+          // The film's surface follows (a move waits for a first frame);
+          // the controls hide after 4 s, so a shot of them comes sooner.
+          await _wait(p[1] == 'controls' ? 400 : 2500);
           continue;
         }
         if (p.length == 2 && p[0] == 'shot') {
@@ -275,7 +276,7 @@ class SmoothLab {
           await _wait(800);
           PlaybackLog.add('LAB shot ${p[1]} film=${st['film'] ?? '-'}'
               '${rect == null ? '' : ' at $rect'}');
-          final until = DateTime.now().add(const Duration(seconds: 15));
+          final until = DateTime.now().add(const Duration(seconds: 25));
           var taken = false;
           while (DateTime.now().isBefore(until)) {
             await _wait(250);
