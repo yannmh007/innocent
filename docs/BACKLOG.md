@@ -16,6 +16,30 @@ Newest first within each group; tick an item by deleting it in the commit that
 does it.
 
 ### WHERE THINGS STAND — read first in a new session (20 Nov 2026)
+- **28 Nov (afternoon): BEYOND MX, SESSION 3 — P1 IN PRODUCTION (branch
+  only; docs/handoff_2026_11_29_beyond_mx_p3.md)**. Built: an ExoPlayer
+  film on Android's own SurfaceView under Flutter's see-through surface
+  (PlayerWindow.kt: Flutter's SurfaceView given an alpha format and the
+  media-overlay layer before the window shows it — no recreate), placed
+  from video_geometry.dart, moved to the texture for Display's colour
+  filters and mirror/flip (each move waits for a first frame), Night mode a
+  black 60 % layer, Screenshot by PixelCopy, secure with FLAG_SECURE,
+  Media3 voting the frame rate on its surface, the dialogs' glass the tint
+  alone at 82 % (72/77 % failed 3:1 for the decoder icon). FOUND, fixed:
+  Aspect ratio never reached ExoPlayer's picture on the texture. FOUND:
+  the smooth flow never granted permissions — on API 34 Android's
+  permission dialog sat over every smooth run (P1-E1 … E11; now
+  lab_grants). Device lab P1-E6 46135660574 … P1-E12 46151148580: moves
+  11-1225 ms, every rectangle as computed (Fit, Crop, 100 %, Stretch, zoom,
+  pan), the dialog, controls and Night mode seen over the film, the
+  decoder dialog 0.5 fps / 16 % against 6.0 / 70 % on the texture, the
+  see-through window free (41 vs 44 %). libmpv mediacodec_embed: media_kit
+  puts vo=gpu back on every video-params and the emulator's GL fails —
+  the realme must measure it. Test Lab: 28 Nov's five were spent by
+  session 2; the 29 Nov plan (59th P1 realme+OPPO, 60th libmpv realme,
+  61st P0) is handoff §3, a reminder set for 08:06 UTC. Branch Build
+  46139477473 green. Waiting on the owner: the tint (82 %), then Test Lab,
+  then "release".
 - **28 Nov: BEYOND MX, SESSION 2 (branch only; handoff
   docs/handoff_2026_11_29_beyond_mx_p2.md when written)**. Test Lab's five
   of 27 Nov were spent (53rd-55th); P0 and the P1 A/B wait for 08:00 UTC

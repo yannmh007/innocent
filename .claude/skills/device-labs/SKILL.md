@@ -136,6 +136,14 @@ Both run only on non-main branches, started by pushing their config file.
   filter, pause, the Screenshot shortcut). A dump taken by polling lags a
   step: read the `LAB shot` line's rectangle first. Pictures for the owner
   come from the Flutter harnesses (player_legibility_test, player_layout).
+- **A flow that clears the app grants its permissions (`lab_grants`).**
+  Until 28 Nov 2026 the smooth flow did `pm clear` and never granted: on
+  API 34 Android's permission dialog (GrantPermissionsActivity and a dim
+  layer) sat over the player for the whole run — every screencap showed
+  the dialog, and the app measured was "inactive" under it (P1-E1 … E11;
+  found by SurfaceFlinger's output layers in P1-E11 46148611527). Test Lab
+  grants every permission itself. When the screen "does not change",
+  read the output layers before blaming the app.
 
 ## Test Lab — `test_device/cloud.env` → device-cloud.yml (real phones)
 - `DEVICES="RE58C2,35 OP573DL1,34"` (realme, OPPO). Five physical tests a
