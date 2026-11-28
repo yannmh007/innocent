@@ -1,14 +1,9 @@
-9_p1_01_fit.png: 1080x2400 · film box 0,820 1080x888 · luma 202 · film on view · in its rect 0,896 1080x608: luma 205, outside 31 · bands top 0 middle 216 bottom 0
-9_p1_02_controls.png: 1080x2400 · film box 0,820 1080x888 · luma 203 · film on view · in its rect 0,896 1080x608: luma 205, outside 31 · bands top 0 middle 216 bottom 0
-9_p1_03_dialog.png: 1080x2400 · film box 0,820 1080x888 · luma 199 · film on view · in its rect 0,896 1080x608: luma 199, outside 31 · bands top 0 middle 216 bottom 0
-9_p1_04_night.png: 1080x2400 · film box 0,820 1080x888 · luma 198 · film on view · in its rect 0,896 1080x608: luma 199, outside 31 · bands top 0 middle 216 bottom 0
-9_p1_05_fit_after.png: 1080x2400 · film box 0,820 1080x888 · luma 201 · film on view · in its rect 0,896 1080x608: luma 202, outside 31 · bands top 0 middle 216 bottom 0
-9_p1_06_paused.png: 1080x2400 · film box 0,820 1080x888 · luma 200 · film on view · in its rect 0,896 1080x608: luma 202, outside 31 · bands top 0 middle 216 bottom 0
-9_p1_07_paused_mirror.png: 1080x2400 · film box 0,820 1080x888 · luma 200 · film on texture · in its rect 0,896 1080x608: luma 201, outside 31 · bands top 0 middle 216 bottom 0
-9_p1_08_paused_back.png: 1080x2400 · film box 0,820 1080x888 · luma 200 · film on view · in its rect 0,896 1080x608: luma 202, outside 31 · the last shot as this one turned: 0.41 (> 1 mirrored) · bands top 0 middle 216 bottom 0
-9_p1_09_tex.png: 1080x2400 · film box 0,820 1080x888 · luma 202 · film on texture · in its rect 0,896 1080x608: luma 204, outside 31 · bands top 0 middle 216 bottom 0
-9_p1_10_tex_controls.png: 1080x2400 · film box 0,820 1080x888 · luma 201 · film on texture · in its rect 0,896 1080x608: luma 202, outside 31 · bands top 0 middle 216 bottom 0
-9_p1_11_tex_dialog.png: 1080x2400 · film box 0,820 1080x888 · luma 198 · film on texture · in its rect 0,896 1080x608: luma 198, outside 31 · bands top 0 middle 216 bottom 0
-9_p1_12_tex_night.png: 1080x2400 · film box 70,820 940x888 · luma 226 · film on texture · in its rect 0,896 1080x608: luma 198, outside 31 · bands top 0 middle 216 bottom 0
-9_p1_13_tex_paused.png: 1080x2400 · film box 0,820 1080x888 · luma 202 · film on texture · in its rect 0,896 1080x608: luma 204, outside 31 · bands top 0 middle 216 bottom 0
-9_p1_14_tex_paused_mirror.png: 1080x2400 · film box 0,820 1080x888 · luma 202 · film on texture · in its rect 0,896 1080x608: luma 204, outside 31 · bands top 0 middle 216 bottom 0
+9_p1_01_sv.png: 1080x2400 · film box 0,820 1080x888 · luma 200 · film on view · in its rect 0,896 1080x608: luma 201, outside 31 · bands top 0 middle 216 bottom 0
+9_p1_02_sv_dialog.png: 1080x2400 · film box 0,820 1080x888 · luma 200 · film on view · in its rect 0,896 1080x608: luma 201, outside 31 · bands top 0 middle 216 bottom 0
+9_p1_03_sv_controls.png: 1080x2400 · film box 0,820 1080x888 · luma 200 · film on view · in its rect 0,896 1080x608: luma 202, outside 31 · bands top 0 middle 216 bottom 0
+9_p1_04_tex.png: 1080x2400 · film box 0,820 1080x888 · luma 201 · film on texture · in its rect 0,896 1080x608: luma 202, outside 31 · bands top 0 middle 216 bottom 0
+9_p1_05_tex_dialog.png: 1080x2400 · film box 0,820 1080x888 · luma 199 · film on texture · in its rect 0,896 1080x608: luma 199, outside 31 · bands top 0 middle 216 bottom 0
+9_p1_06_tex_controls.png: 1080x2400 · film box 0,164 1080x2080 · luma 87 · film on texture · in its rect 0,896 1080x608: luma 203, outside 32 · bands top 2 middle 216 bottom 2
+9_p1_07_op.png: 1080x2400 · film box 0,820 1080x888 · luma 202 · film on texture · in its rect 0,896 1080x608: luma 204, outside 31 · bands top 0 middle 216 bottom 0
+9_p1_08_op_dialog.png: 1080x2400 · film box 0,820 1080x888 · luma 200 · film on texture · in its rect 0,896 1080x608: luma 201, outside 31 · bands top 0 middle 216 bottom 0
+9_p1_09_op_controls.png: 1080x2400 · film box 0,164 1080x2080 · luma 87 · film on texture · in its rect 0,896 1080x608: luma 202, outside 32 · bands top 2 middle 216 bottom 2

@@ -1,54 +1,273 @@
-== shot 1 fit
-+ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#229) uid=10192
+== shot 1 sv
+  - Output Layer 0x76a580a074e0(SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#221)
+  - Output Layer 0x76a580a09510(SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#201)
+  - Output Layer 0x76a580a0e250(com.innocent.media/com.innocent.media.MainActivity#196)
+  - Output Layer 0x76a580a0c890(Dim Layer for - Task=9#213)
+  - Output Layer 0x76a580a06e70(com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity#208)
+  - Output Layer 0x76a580a08ea0(ScreenDecorOverlay#126)
+  - Output Layer 0x76a580a06800(ScreenDecorOverlayBottom#127)
+Display 4619827259835644672 (active) HWC layers:
+ SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#221
+ SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#201
+ com.innocent.media/com.innocent.media.MainActivity#196
+ Dim Layer for - Task=9#213
+ com.google.android.permissioncontrol[...]sion.ui.GrantPermissionsActivity#208
+ ScreenDecorOverlay#126
+  Window #0 Window{8cacb1b u0 ScreenDecorOverlayBottom}:
+  Window #1 Window{b53412b u0 ScreenDecorOverlay}:
+  Window #2 Window{b19c78e u0 SecondaryHomeHandle0}:
+  Window #3 Window{ee283f2 u0 NavigationBar0}:
+  Window #4 Window{79d8474 u0 NotificationShade}:
+  Window #5 Window{467c699 u0 StatusBar}:
+  Window #6 Window{4f8f2d9 u0 ShellDropTarget}:
+  Window #7 Window{c354216 u0 InputMethod}:
+  Window #8 Window{537919c u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity}:
+  Window #9 Window{c3d0a4e u0 com.innocent.media/com.innocent.media.MainActivity}:
+== shot 1 sv
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#220) uid=10192
       layerStack=   0, z=       -2, pos=(0,896), size=(   0,   0), crop=[  0,   0, 640, 360], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=1, dataspace=BT709 sRGB Full range, defaultPixelFormat=Unknown/None, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.69, 0.00][0.00, 1.69]
       activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#230) uid=10192
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#221) uid=10192
       layerStack=   0, z=        0, pos=(0,896), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=1, invalidate=0, dataspace=BT601_525 SMPTE_170M Limited range, defaultPixelFormat=Unknown 0x000023, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000102, tr=[1.69, 0.00][0.00, 1.69]
-      activeBuffer=[ 640x 360:4196659,Unknown 0x000023], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, dequeueTime:146709705652}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#209) uid=10192
+      activeBuffer=[ 640x 360:4196659,Unknown 0x000023], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={dequeueTime:154110249090, 9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#200) uid=10192
       layerStack=   0, z=       -1, pos=(0,0), size=(   0,   0), crop=[  0,   0, 1080, 2400], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=1, dataspace=BT709 sRGB Full range, defaultPixelFormat=Unknown/None, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[0.00, 0.00][0.00, 0.00]
       activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#210) uid=10192
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#201) uid=10192
       layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=RGBA_8888, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000500, tr=[0.00, 0.00][0.00, 0.00]
-      activeBuffer=[1080x2400:2816,RGBA_8888], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={dequeueTime:135659159865, 9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (com.innocent.media/com.innocent.media.MainActivity#205) uid=10192
+      activeBuffer=[1080x2400:2816,RGBA_8888], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, dequeueTime:153531066689}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (com.innocent.media/com.innocent.media.MainActivity#196) uid=10192
       layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=RGBA_8888, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000100, tr=[0.00, 0.00][0.00, 0.00]
-      activeBuffer=[1080x2400:2816,RGBA_8888], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={dequeueTime:131135171203, windowType:1, 9:4bytes, ownerPID:6625, ownerUID:10192}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (Bounds for - com.innocent.media/com.innocent.media.MainActivity#208) uid=10192
+      activeBuffer=[1080x2400:2816,RGBA_8888], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={ownerUID:10192, ownerPID:6533, 9:4bytes, dequeueTime:136780925287, windowType:1}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Bounds for - com.innocent.media/com.innocent.media.MainActivity#199) uid=10192
       layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0, 1080, 2400], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=1, dataspace=BT709 sRGB Full range, defaultPixelFormat=Unknown/None, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[0.00, 0.00][0.00, 0.00]
-== shot 2 controls
-+ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#229) uid=10192
+== shot 2 sv_dialog
+  - Output Layer 0x76a580a074e0(SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#221)
+  - Output Layer 0x76a580a09510(SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#201)
+  - Output Layer 0x76a580a0e250(com.innocent.media/com.innocent.media.MainActivity#196)
+  - Output Layer 0x76a580a0c890(Dim Layer for - Task=9#213)
+  - Output Layer 0x76a580a06e70(com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity#208)
+  - Output Layer 0x76a580a08ea0(ScreenDecorOverlay#126)
+  - Output Layer 0x76a580a06800(ScreenDecorOverlayBottom#127)
+Display 4619827259835644672 (active) HWC layers:
+ SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#221
+ SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#201
+ com.innocent.media/com.innocent.media.MainActivity#196
+ Dim Layer for - Task=9#213
+ com.google.android.permissioncontrol[...]sion.ui.GrantPermissionsActivity#208
+ ScreenDecorOverlay#126
+  Window #0 Window{8cacb1b u0 ScreenDecorOverlayBottom}:
+  Window #1 Window{b53412b u0 ScreenDecorOverlay}:
+  Window #2 Window{b19c78e u0 SecondaryHomeHandle0}:
+  Window #3 Window{ee283f2 u0 NavigationBar0}:
+  Window #4 Window{79d8474 u0 NotificationShade}:
+  Window #5 Window{467c699 u0 StatusBar}:
+  Window #6 Window{4f8f2d9 u0 ShellDropTarget}:
+  Window #7 Window{c354216 u0 InputMethod}:
+  Window #8 Window{537919c u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity}:
+  Window #9 Window{c3d0a4e u0 com.innocent.media/com.innocent.media.MainActivity}:
+== shot 2 sv_dialog
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#220) uid=10192
       layerStack=   0, z=       -2, pos=(0,896), size=(   0,   0), crop=[  0,   0, 640, 360], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=1, dataspace=BT709 sRGB Full range, defaultPixelFormat=Unknown/None, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.69, 0.00][0.00, 1.69]
       activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#230) uid=10192
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#221) uid=10192
       layerStack=   0, z=        0, pos=(0,896), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=1, invalidate=0, dataspace=BT601_525 SMPTE_170M Limited range, defaultPixelFormat=Unknown 0x000023, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000102, tr=[1.69, 0.00][0.00, 1.69]
-      activeBuffer=[ 640x 360:4196659,Unknown 0x000023], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, dequeueTime:154453613904}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#209) uid=10192
+      activeBuffer=[ 640x 360:4196659,Unknown 0x000023], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, dequeueTime:158998386432}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#200) uid=10192
       layerStack=   0, z=       -1, pos=(0,0), size=(   0,   0), crop=[  0,   0, 1080, 2400], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=1, dataspace=BT709 sRGB Full range, defaultPixelFormat=Unknown/None, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[0.00, 0.00][0.00, 0.00]
       activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#210) uid=10192
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#201) uid=10192
       layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=RGBA_8888, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000500, tr=[0.00, 0.00][0.00, 0.00]
-      activeBuffer=[1080x2400:2816,RGBA_8888], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={dequeueTime:155090422905, 9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (com.innocent.media/com.innocent.media.MainActivity#205) uid=10192
+      activeBuffer=[1080x2400:2816,RGBA_8888], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, dequeueTime:159235177915}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (com.innocent.media/com.innocent.media.MainActivity#196) uid=10192
       layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=RGBA_8888, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000100, tr=[0.00, 0.00][0.00, 0.00]
-      activeBuffer=[1080x2400:2816,RGBA_8888], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, windowType:1, dequeueTime:131135171203, ownerPID:6625, ownerUID:10192}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (Bounds for - com.innocent.media/com.innocent.media.MainActivity#208) uid=10192
+      activeBuffer=[1080x2400:2816,RGBA_8888], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={ownerUID:10192, ownerPID:6533, dequeueTime:136780925287, windowType:1, 9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Bounds for - com.innocent.media/com.innocent.media.MainActivity#199) uid=10192
       layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0, 1080, 2400], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=1, dataspace=BT709 sRGB Full range, defaultPixelFormat=Unknown/None, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[0.00, 0.00][0.00, 0.00]
-== shot 3 dialog
-+ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#229) uid=10192
+== shot 3 sv_controls
+  - Output Layer 0x76a580a074e0(SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#221)
+  - Output Layer 0x76a580a09510(SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#201)
+  - Output Layer 0x76a580a0e250(com.innocent.media/com.innocent.media.MainActivity#196)
+  - Output Layer 0x76a580a0c890(Dim Layer for - Task=9#213)
+  - Output Layer 0x76a580a06e70(com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity#208)
+  - Output Layer 0x76a580a08ea0(ScreenDecorOverlay#126)
+  - Output Layer 0x76a580a06800(ScreenDecorOverlayBottom#127)
+Display 4619827259835644672 (active) HWC layers:
+ SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#221
+ SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#201
+ com.innocent.media/com.innocent.media.MainActivity#196
+ Dim Layer for - Task=9#213
+ com.google.android.permissioncontrol[...]sion.ui.GrantPermissionsActivity#208
+ ScreenDecorOverlay#126
+  Window #0 Window{8cacb1b u0 ScreenDecorOverlayBottom}:
+  Window #1 Window{b53412b u0 ScreenDecorOverlay}:
+  Window #2 Window{b19c78e u0 SecondaryHomeHandle0}:
+  Window #3 Window{ee283f2 u0 NavigationBar0}:
+  Window #4 Window{79d8474 u0 NotificationShade}:
+  Window #5 Window{467c699 u0 StatusBar}:
+  Window #6 Window{4f8f2d9 u0 ShellDropTarget}:
+  Window #7 Window{c354216 u0 InputMethod}:
+  Window #8 Window{537919c u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity}:
+  Window #9 Window{c3d0a4e u0 com.innocent.media/com.innocent.media.MainActivity}:
+== shot 3 sv_controls
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#220) uid=10192
       layerStack=   0, z=       -2, pos=(0,896), size=(   0,   0), crop=[  0,   0, 640, 360], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=1, dataspace=BT709 sRGB Full range, defaultPixelFormat=Unknown/None, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.69, 0.00][0.00, 1.69]
       activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#230) uid=10192
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#221) uid=10192
       layerStack=   0, z=        0, pos=(0,896), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=1, invalidate=0, dataspace=BT601_525 SMPTE_170M Limited range, defaultPixelFormat=Unknown 0x000023, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000102, tr=[1.69, 0.00][0.00, 1.69]
-      activeBuffer=[ 640x 360:4196659,Unknown 0x000023], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, dequeueTime:167071070597}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#209) uid=10192
+      activeBuffer=[ 640x 360:4196659,Unknown 0x000023], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={dequeueTime:166624527664, 9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#200) uid=10192
       layerStack=   0, z=       -1, pos=(0,0), size=(   0,   0), crop=[  0,   0, 1080, 2400], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=1, dataspace=BT709 sRGB Full range, defaultPixelFormat=Unknown/None, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[0.00, 0.00][0.00, 0.00]
       activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#210) uid=10192
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#201) uid=10192
       layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=RGBA_8888, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000500, tr=[0.00, 0.00][0.00, 0.00]
-      activeBuffer=[1080x2400:2816,RGBA_8888], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, dequeueTime:157590692535}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (com.innocent.media/com.innocent.media.MainActivity#205) uid=10192
+      activeBuffer=[1080x2400:2816,RGBA_8888], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, dequeueTime:167602706016}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (com.innocent.media/com.innocent.media.MainActivity#196) uid=10192
       layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=RGBA_8888, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000100, tr=[0.00, 0.00][0.00, 0.00]
-      activeBuffer=[1080x2400:2816,RGBA_8888], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={ownerPID:6625, ownerUID:10192, dequeueTime:131135171203, windowType:1, 9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
-+ Layer (Bounds for - com.innocent.media/com.innocent.media.MainActivity#208) uid=10192
+      activeBuffer=[1080x2400:2816,RGBA_8888], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, ownerPID:6533, ownerUID:10192, windowType:1, dequeueTime:136780925287}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Bounds for - com.innocent.media/com.innocent.media.MainActivity#199) uid=10192
       layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0, 1080, 2400], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=1, dataspace=BT709 sRGB Full range, defaultPixelFormat=Unknown/None, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[0.00, 0.00][0.00, 0.00]
+== shot 4 tex
+  - Output Layer 0x76a580a09510(SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#201)
+  - Output Layer 0x76a580a0e250(com.innocent.media/com.innocent.media.MainActivity#196)
+  - Output Layer 0x76a580a0c890(Dim Layer for - Task=9#213)
+  - Output Layer 0x76a580a06e70(com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity#208)
+  - Output Layer 0x76a580a08ea0(ScreenDecorOverlay#126)
+  - Output Layer 0x76a580a06800(ScreenDecorOverlayBottom#127)
+Display 4619827259835644672 (active) HWC layers:
+ SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#201
+ com.innocent.media/com.innocent.media.MainActivity#196
+ Dim Layer for - Task=9#213
+ com.google.android.permissioncontrol[...]sion.ui.GrantPermissionsActivity#208
+ ScreenDecorOverlay#126
+ ScreenDecorOverlayBottom#127
+  Window #0 Window{8cacb1b u0 ScreenDecorOverlayBottom}:
+  Window #1 Window{b53412b u0 ScreenDecorOverlay}:
+  Window #2 Window{b19c78e u0 SecondaryHomeHandle0}:
+  Window #3 Window{ee283f2 u0 NavigationBar0}:
+  Window #4 Window{79d8474 u0 NotificationShade}:
+  Window #5 Window{467c699 u0 StatusBar}:
+  Window #6 Window{4f8f2d9 u0 ShellDropTarget}:
+  Window #7 Window{c354216 u0 InputMethod}:
+  Window #8 Window{537919c u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity}:
+  Window #9 Window{c3d0a4e u0 com.innocent.media/com.innocent.media.MainActivity}:
+== shot 5 tex_dialog
+  - Output Layer 0x76a580a09510(SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#201)
+  - Output Layer 0x76a580a0e250(com.innocent.media/com.innocent.media.MainActivity#196)
+  - Output Layer 0x76a580a0c890(Dim Layer for - Task=9#213)
+  - Output Layer 0x76a580a06e70(com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity#208)
+  - Output Layer 0x76a580a08ea0(ScreenDecorOverlay#126)
+  - Output Layer 0x76a580a06800(ScreenDecorOverlayBottom#127)
+Display 4619827259835644672 (active) HWC layers:
+ SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#201
+ com.innocent.media/com.innocent.media.MainActivity#196
+ Dim Layer for - Task=9#213
+ com.google.android.permissioncontrol[...]sion.ui.GrantPermissionsActivity#208
+ ScreenDecorOverlay#126
+ ScreenDecorOverlayBottom#127
+  Window #0 Window{8cacb1b u0 ScreenDecorOverlayBottom}:
+  Window #1 Window{b53412b u0 ScreenDecorOverlay}:
+  Window #2 Window{b19c78e u0 SecondaryHomeHandle0}:
+  Window #3 Window{ee283f2 u0 NavigationBar0}:
+  Window #4 Window{79d8474 u0 NotificationShade}:
+  Window #5 Window{467c699 u0 StatusBar}:
+  Window #6 Window{4f8f2d9 u0 ShellDropTarget}:
+  Window #7 Window{c354216 u0 InputMethod}:
+  Window #8 Window{537919c u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity}:
+  Window #9 Window{c3d0a4e u0 com.innocent.media/com.innocent.media.MainActivity}:
+== shot 6 tex_controls
+  - Output Layer 0x76a580a09510(SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#201)
+  - Output Layer 0x76a580a0e250(com.innocent.media/com.innocent.media.MainActivity#196)
+  - Output Layer 0x76a580a0c890(Dim Layer for - Task=9#213)
+  - Output Layer 0x76a580a06e70(com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity#208)
+  - Output Layer 0x76a580a08ea0(ScreenDecorOverlay#126)
+  - Output Layer 0x76a580a06800(ScreenDecorOverlayBottom#127)
+Display 4619827259835644672 (active) HWC layers:
+ SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#201
+ com.innocent.media/com.innocent.media.MainActivity#196
+ Dim Layer for - Task=9#213
+ com.google.android.permissioncontrol[...]sion.ui.GrantPermissionsActivity#208
+ ScreenDecorOverlay#126
+ ScreenDecorOverlayBottom#127
+  Window #0 Window{8cacb1b u0 ScreenDecorOverlayBottom}:
+  Window #1 Window{b53412b u0 ScreenDecorOverlay}:
+  Window #2 Window{b19c78e u0 SecondaryHomeHandle0}:
+  Window #3 Window{ee283f2 u0 NavigationBar0}:
+  Window #4 Window{79d8474 u0 NotificationShade}:
+  Window #5 Window{467c699 u0 StatusBar}:
+  Window #6 Window{4f8f2d9 u0 ShellDropTarget}:
+  Window #7 Window{c354216 u0 InputMethod}:
+  Window #8 Window{537919c u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity}:
+  Window #9 Window{c3d0a4e u0 com.innocent.media/com.innocent.media.MainActivity}:
+== shot 7 op
+  - Output Layer 0x76a580a0f5a0(SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#230)
+  - Output Layer 0x76a580a0e250(com.innocent.media/com.innocent.media.MainActivity#196)
+  - Output Layer 0x76a580a0c890(Dim Layer for - Task=9#213)
+  - Output Layer 0x76a580a06e70(com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity#208)
+  - Output Layer 0x76a580a08ea0(ScreenDecorOverlay#126)
+  - Output Layer 0x76a580a06800(ScreenDecorOverlayBottom#127)
+Display 4619827259835644672 (active) HWC layers:
+ SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#230
+ com.innocent.media/com.innocent.media.MainActivity#196
+ Dim Layer for - Task=9#213
+ com.google.android.permissioncontrol[...]sion.ui.GrantPermissionsActivity#208
+ ScreenDecorOverlay#126
+ ScreenDecorOverlayBottom#127
+  Window #0 Window{8cacb1b u0 ScreenDecorOverlayBottom}:
+  Window #1 Window{b53412b u0 ScreenDecorOverlay}:
+  Window #2 Window{b19c78e u0 SecondaryHomeHandle0}:
+  Window #3 Window{ee283f2 u0 NavigationBar0}:
+  Window #4 Window{79d8474 u0 NotificationShade}:
+  Window #5 Window{467c699 u0 StatusBar}:
+  Window #6 Window{4f8f2d9 u0 ShellDropTarget}:
+  Window #7 Window{c354216 u0 InputMethod}:
+  Window #8 Window{537919c u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity}:
+  Window #9 Window{c3d0a4e u0 com.innocent.media/com.innocent.media.MainActivity}:
+== shot 8 op_dialog
+  - Output Layer 0x76a580a0f5a0(SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#230)
+  - Output Layer 0x76a580a0e250(com.innocent.media/com.innocent.media.MainActivity#196)
+  - Output Layer 0x76a580a0c890(Dim Layer for - Task=9#213)
+  - Output Layer 0x76a580a06e70(com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity#208)
+  - Output Layer 0x76a580a08ea0(ScreenDecorOverlay#126)
+  - Output Layer 0x76a580a06800(ScreenDecorOverlayBottom#127)
+Display 4619827259835644672 (active) HWC layers:
+ SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#230
+ com.innocent.media/com.innocent.media.MainActivity#196
+ Dim Layer for - Task=9#213
+ com.google.android.permissioncontrol[...]sion.ui.GrantPermissionsActivity#208
+ ScreenDecorOverlay#126
+ ScreenDecorOverlayBottom#127
+  Window #0 Window{8cacb1b u0 ScreenDecorOverlayBottom}:
+  Window #1 Window{b53412b u0 ScreenDecorOverlay}:
+  Window #2 Window{b19c78e u0 SecondaryHomeHandle0}:
+  Window #3 Window{ee283f2 u0 NavigationBar0}:
+  Window #4 Window{79d8474 u0 NotificationShade}:
+  Window #5 Window{467c699 u0 StatusBar}:
+  Window #6 Window{4f8f2d9 u0 ShellDropTarget}:
+  Window #7 Window{c354216 u0 InputMethod}:
+  Window #8 Window{537919c u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity}:
+  Window #9 Window{c3d0a4e u0 com.innocent.media/com.innocent.media.MainActivity}:
+== shot 9 op_controls
+  - Output Layer 0x76a580a0f5a0(SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#230)
+  - Output Layer 0x76a580a0e250(com.innocent.media/com.innocent.media.MainActivity#196)
+  - Output Layer 0x76a580a0c890(Dim Layer for - Task=9#213)
+  - Output Layer 0x76a580a06e70(com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity#208)
+  - Output Layer 0x76a580a08ea0(ScreenDecorOverlay#126)
+  - Output Layer 0x76a580a06800(ScreenDecorOverlayBottom#127)
+Display 4619827259835644672 (active) HWC layers:
+ SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#230
+ com.innocent.media/com.innocent.media.MainActivity#196
+ Dim Layer for - Task=9#213
+ com.google.android.permissioncontrol[...]sion.ui.GrantPermissionsActivity#208
+ ScreenDecorOverlay#126
+ ScreenDecorOverlayBottom#127
+  Window #0 Window{8cacb1b u0 ScreenDecorOverlayBottom}:
+  Window #1 Window{b53412b u0 ScreenDecorOverlay}:
+  Window #2 Window{b19c78e u0 SecondaryHomeHandle0}:
+  Window #3 Window{ee283f2 u0 NavigationBar0}:
+  Window #4 Window{79d8474 u0 NotificationShade}:
+  Window #5 Window{467c699 u0 StatusBar}:
+  Window #6 Window{4f8f2d9 u0 ShellDropTarget}:
+  Window #7 Window{c354216 u0 InputMethod}:
+  Window #8 Window{537919c u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity}:
+  Window #9 Window{c3d0a4e u0 com.innocent.media/com.innocent.media.MainActivity}:
