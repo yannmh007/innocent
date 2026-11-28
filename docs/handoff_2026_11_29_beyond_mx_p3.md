@@ -11,9 +11,11 @@ skills `device-labs`, `ui-design`, `release`.
 - 28 Nov (session 2): P1 = the film on Android's SurfaceView, the dialogs'
   glass a tint alone (as MX); Display's colour filters and mirror/flip
   fall back to the texture.
-- Asked this session (§5): the tint's strength over the film (82 %), and
-  whether to go on to Test Lab and then the release. Not answered when
-  this was written.
+- 28 Nov (session 3): the dialogs' tint over a film on its own
+  SurfaceView at **82 %** — **approved** (after the before/after sheet:
+  the film blurred under 72 % beside the film under 82 %, no blur, over a
+  white, a busy and a colourful frame). Test Lab next (§3), then the
+  release when the owner says "release".
 
 ## 1. What was built (branch, not live)
 
@@ -97,9 +99,7 @@ Each push: a dated comment counting the day's tests; check.py gates it.
 
 ## 5. The owner's steps
 
-1. Now: look at the dialog picture (before: the film blurred under 72 %;
-   after: the film on its SurfaceView under 82 %, no blur) over a white, a
-   busy and a colourful frame, and answer: 82 % as shown, or another.
+1. Done: the tint at 82 % approved (28 Nov).
 2. After Test Lab (29 Nov) and a release you ask for, on the phone with a
    catalogue film: (a) ⋮, CC, the decoder dialog over the film — readable,
    no blur; (b) the screen button through Fit, Stretch, Crop, 100 %; a

@@ -38,8 +38,8 @@ does it.
   the realme must measure it. Test Lab: 28 Nov's five were spent by
   session 2; the 29 Nov plan (59th P1 realme+OPPO, 60th libmpv realme,
   61st P0) is handoff §3, a reminder set for 08:06 UTC. Branch Build
-  46139477473 green. Waiting on the owner: the tint (82 %), then Test Lab,
-  then "release".
+  46139477473 green. THE OWNER APPROVED the 82 % tint (28 Nov, after the
+  before/after sheet). Next: Test Lab (29 Nov), then "release".
 - **28 Nov: BEYOND MX, SESSION 2 (branch only; handoff
   docs/handoff_2026_11_29_beyond_mx_p2.md when written)**. Test Lab's five
   of 27 Nov were spent (53rd-55th); P0 and the P1 A/B wait for 08:00 UTC
