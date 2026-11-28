@@ -1,40 +1,40 @@
-Load: 20.44 / 4.85 / 1.61
-CPU usage from 189803ms to 181702ms ago (2026-11-28 13:31:17.127 to 2026-11-28 13:31:25.229):
-  37% 517/system_server: 27% user + 9.8% kernel / faults: 26604 minor 23 major
-  15% 1389/com.google.android.gms.persistent: 11% user + 3.5% kernel / faults: 22852 minor 1 major
-  13% 1084/com.google.android.apps.nexuslauncher: 8.8% user + 4.6% kernel / faults: 36081 minor 14 major
-  13% 1428/com.google.android.gms: 10% user + 2.9% kernel / faults: 25328 minor 2482 major
-  9.3% 2443/com.google.android.apps.wallpaper: 8.8% user + 0.4% kernel / faults: 2987 minor
-  7.8% 1513/com.google.android.inputmethod.latin: 6.5% user + 1.3% kernel / faults: 4340 minor
-  7.2% 1708/com.google.android.googlequicksearchbox:search: 5.4% user + 1.8% kernel / faults: 10597 minor 495 major
-  5% 1694/com.google.android.apps.youtube.music: 4.4% user + 0.6% kernel / faults: 15240 minor
-  4.3% 1536/com.google.android.apps.wellbeing: 3.1% user + 1.1% kernel / faults: 8796 minor 15 major
-  4.2% 452/logcat: 0.3% user + 3.8% kernel
-  4% 832/com.android.systemui: 2% user + 1.9% kernel / faults: 5627 minor 4 major
-  1.9% 1046/com.android.settings: 1.5% user + 0.4% kernel / faults: 6773 minor 38 major
-  3% 2562/kworker/1:3-kdmflush/254:40: 0% user + 3% kernel
-  2.7% 388/android.hardware.graphics.composer3-service.ranchu: 0% user + 2.7% kernel
-  2.4% 401/surfaceflinger: 0.3% user + 2.1% kernel
-  1.8% 834/com.google.android.permissioncontroller: 1.2% user + 0.6% kernel / faults: 2576 minor 1 major
-  1.8% 2716/com.google.android.dialer: 1.4% user + 0.3% kernel / faults: 3619 minor 1 major
-  1.7% 187/jbd2/dm-40-8: 0% user + 1.7% kernel
-  1.7% 1571/com.google.android.as: 1.3% user + 0.3% kernel / faults: 4448 minor 1 major
-  1.6% 131/logd: 0.6% user + 0.9% kernel / faults: 316 minor
-  1.4% 25/kworker/1:0H-kverityd: 0% user + 1.4% kernel
-  1.4% 1710/com.google.process.gservices: 0.9% user + 0.4% kernel / faults: 916 minor
-  1.2% 1823/com.google.android.youtube: 0.8% user + 0.3% kernel / faults: 3843 minor 2 major
-  1.1% 23/ksoftirqd/1: 0% user + 1.1% kernel
-  0.9% 134/servicemanager: 0.3% user + 0.6% kernel / faults: 6 minor
-  0.9% 1045/com.android.phone: 0.7% user + 0.2% kernel / faults: 1037 minor 1 major
-  0.9% 2738/com.google.android.tts: 0.7% user + 0.2% kernel / faults: 1434 minor
-  0.8% 335/statsd: 0.3% user + 0.4% kernel / faults: 16 minor
-  0.8% 337/zygote64: 0% user + 0.8% kernel / faults: 700 minor
-  0.8% 1593/com.google.android.providers.media.module: 0.7% user + 0.1% kernel / faults: 1408 minor
-  0.1% 321/dhcpclient: 0% user + 0.1% kernel / faults: 2 minor
-  0.3% 358/android.hardware.sensors-service.multihal: 0% user + 0.2% kernel / faults: 3 minor
-  0.4% 1/init: 0.1% user + 0.3% kernel / faults: 121 minor
-  0.4% 41/kswapd0: 0% user + 0.4% kernel
-  0.4% 336/netd: 0.1% user + 0.3% kernel / faults: 471 minor
-  0.2% 2020/com.google.android.devicelockcontroller: 0.1% user + 0.1% kernel / faults: 1254 minor
-  0.4% 2370/com.google.android.contacts: 0.3% user + 0.1% kernel / faults: 210 minor
-  0.3% 464/media.extractor: 0.2% user + 0.1% kernel / faults: 41 minor
+Load: 14.59 / 3.22 / 1.05
+CPU usage from 246164ms to 239889ms ago (2026-11-28 13:48:07.707 to 2026-11-28 13:48:13.982):
+  38% 519/system_server: 28% user + 10% kernel / faults: 21849 minor 27 major
+  15% 1092/com.google.android.apps.nexuslauncher: 5.1% user + 10% kernel / faults: 22467 minor 23 major
+  14% 1677/zygote64: 10% user + 3.9% kernel / faults: 26702 minor 1445 major
+  9% 1549/com.google.android.inputmethod.latin: 7.6% user + 1.4% kernel / faults: 4846 minor 8 major
+  8.6% 388/android.hardware.graphics.composer3-service.ranchu: 0.3% user + 8.3% kernel / faults: 11 minor
+  8.4% 1401/com.google.android.gms.persistent: 6.5% user + 1.8% kernel / faults: 14067 minor 52 major
+  5.9% 1452/com.google.android.gms: 4.5% user + 1.4% kernel / faults: 7283 minor 3249 major
+  5.3% 836/com.android.systemui: 3.1% user + 2.1% kernel / faults: 3726 minor 4 major
+  4.9% 1669/zygote64: 4.1% user + 0.7% kernel / faults: 7107 minor 815 major
+  4.3% 400/surfaceflinger: 0.3% user + 4% kernel / faults: 844 minor
+  4.4% 2292/com.google.android.gm: 3.4% user + 0.9% kernel / faults: 8256 minor 6 major
+  3.9% 457/logcat: 0.4% user + 3.4% kernel
+  3.6% 1618/com.google.android.as: 2.8% user + 0.7% kernel / faults: 5694 minor 1 major
+  3.1% 839/com.google.android.permissioncontroller: 2.1% user + 0.9% kernel / faults: 3638 minor
+  2.8% 1052/com.android.phone: 2.3% user + 0.4% kernel / faults: 3581 minor 1 major
+  2.2% 1553/com.google.android.apps.wellbeing: 2% user + 0.1% kernel / faults: 4709 minor
+  1.7% 132/logd: 0.6% user + 1% kernel / faults: 309 minor
+  1.5% 417/adbd: 0.1% user + 1.4% kernel / faults: 20163 minor
+  1.5% 1004/com.android.networkstack.process: 1% user + 0.4% kernel / faults: 1583 minor 4 major
+  1% 41/kswapd0: 0% user + 1% kernel
+  1% 71/kworker/1:3H-kverityd: 0% user + 1% kernel
+  1% 187/jbd2/dm-40-8: 0% user + 1% kernel
+  1% 334/statsd: 0.3% user + 0.7% kernel / faults: 224 minor
+  1.1% 1715/com.google.android.youtube: 0.7% user + 0.3% kernel / faults: 2536 minor
+  0.9% 36/kworker/1:1-virtio_vsock: 0% user + 0.9% kernel
+  0.4% 147/kworker/1:3-kdmflush/254:40: 0% user + 0.4% kernel
+  0.9% 2035/com.google.android.contacts: 0.7% user + 0.1% kernel / faults: 2297 minor
+  0.7% 1/init: 0% user + 0.7% kernel / faults: 1 minor
+  0.1% 335/netd: 0% user + 0% kernel / faults: 706 minor 11 major
+  0.7% 336/zygote64: 0% user + 0.7% kernel / faults: 368 minor
+  0.7% 1648/zygote64: 0.7% user + 0% kernel / faults: 1657 minor
+  0.3% 200/apexd: 0% user + 0.3% kernel
+  0.3% 464/media.extractor: 0.1% user + 0.1% kernel / faults: 981 minor 5 major
+  0.6% 1504/android.process.acore: 0.4% user + 0.1% kernel / faults: 523 minor
+  0.6% 1659/zygote64: 0.6% user + 0% kernel / faults: 1452 minor 7 major
+  0.6% 1754/com.google.process.gservices: 0.4% user + 0.1% kernel / faults: 322 minor
+  0.4% 1620/com.google.android.providers.media.module: 0.3% user + 0.1% kernel / faults: 489 minor
+  0.4% 2531/com.android.chrome: 0.3% user + 0.1% kernel / faults: 1084 minor
