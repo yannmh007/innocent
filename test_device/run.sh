@@ -993,6 +993,12 @@ for flow in $FLOWS; do
     if [ -z "$jt" ]; then log "flow smooth: no JUMPS_TITLE in config.env — skipped"; continue; fi
     adb shell am force-stop "$PKG"
     adb shell pm clear "$PKG" >/dev/null 2>&1 || true
+    # A cleared app asks for its permissions again, and Android's dialog
+    # stayed over the player for the whole smooth run (P1-E11 46148611527:
+    # GrantPermissionsActivity and a dim layer in every shot's output
+    # layers; every screencap read the dialog). Granted first, as a viewer
+    # who said yes once has them.
+    lab_grants
     d="/sdcard/Android/data/$PKG/files"
     adb shell mkdir -p "$d" >/dev/null 2>&1
     adb shell "echo title:$jt > $d/lab_stream_url"
