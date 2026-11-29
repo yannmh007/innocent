@@ -32,7 +32,8 @@ Flutter's frames a second:
 | pinch: SurfaceView / texture | **154** / 97 | 50.7 / 58.5 | 67 / 85 | **20.6** / 58.4 |
 
 p = main thread profiled. * the app's main thread 24-29 % and DartWorker
-8-10 % in that window (other work, not the film). On the SurfaceView the
+8-10 % in that window (other work, not the film; session 3 read it as the
+60-s read-ahead, the line measured 8-9 Mbit/s). On the SurfaceView the
 film costs only the decoder (MediaCodec 11-15 %, ExoPlayer 10 %, binder
 6-8 %): Flutter's raster thread 0 %, the main thread 1-2 %.
 
@@ -73,6 +74,10 @@ not an A/B: the `seek:` steps measure it in one (§3).
 | Lab | `smooth_lab.dart` `seek:LOOK:N`, `_labAct` `seek@SHARE` | N jumps with that surface, spread by the golden ratio (never the same place twice); `LAB seek …` beside `exo picture after seek`. |
 | Lab | `media_kit_player_service.dart` `labMpvSurface` | The new output and the re-set count known before the hwdec change; a line when the six are spent. |
 
+Tests: flutter analyze no errors; flutter test 2205 passed (here); branch
+Build 46252249105 (0263e56a) green: Analyze, tests, the JVM seal, signed
+arm64 and 32-bit APKs, every library on a 16 KB page.
+
 Device lab P1-E14 46250041369: the transform proven on the emulator's
 screen pixels (shots_measure): every film box where its rectangle says
 and as P1-E8's layout put it — Fit 0,896 1080x608; Crop -1593,0 4267x2400
@@ -106,7 +111,12 @@ pushes them (§5).
    play:film:now:20 play:controls:now:12 play:film:mpvembed:20
    play:controls:mpvembed:12 play:film:mpvembedprof:12"`, DEVICES
    "RE58C2,35". It took if Flutter draws ~0 fps there and no `NOT set
-   again` line.
+   again` line. If it still goes back to the texture: session 3's way
+   (checked in third_party/media_kit_video …/real.dart:215 — media_kit
+   puts its own surface and vo back only when its configured `vo` is
+   `gpu`): a VideoController made with `VideoControllerConfiguration(vo:
+   'mediacodec_embed', hwdec: 'mediacodec')`, then the lab's `wid`;
+   mediacodec_embed into media_kit's own texture is worth a number too.
 3. **Sixty-fourth** (realme + OPPO, tests 4-5): P0 on the candidate
    (`STREAM_SMOOTH=""`, `STREAM_AUTOJUMPS="0.10 0.20 0.63 0.54 0.83
    0.93"`): 16 PASS 1 SKIP expected.
