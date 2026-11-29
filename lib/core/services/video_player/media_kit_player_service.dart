@@ -3623,6 +3623,11 @@ class MediaKitPlayerService implements VideoPlayerService, SlowEngine {
     }
     _labMpvWid = wid;
     _labMpvVo = embed ? 'mediacodec_embed' : 'gpu';
+    // Six re-sets for each switch: the sixtieth (46244300146) spent all six
+    // on `mpvsv` (the decoder going mediacodec ↔ mediacodec-copy with each
+    // output, a new video-params each time) and had none left for
+    // `mpvembed`, which media_kit then turned back to vo=gpu for good.
+    _labMpvReapplied = 0;
     _labMpvSize = '${w}x$h';
     await _labMpvApply();
     // media_kit puts its own surface and vo=gpu back on every new
