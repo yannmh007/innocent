@@ -1,7 +1,0 @@
-Starting: Intent { cmp=com.innocent.media/.MainActivity }
-Status: ok
-LaunchState: COLD
-Activity: com.innocent.media/.MainActivity
-TotalTime: 2355
-WaitTime: 2364
-Complete

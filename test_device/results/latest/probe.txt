@@ -11,8 +11,8 @@ HTTP/2 206
 content-length: 1024
 content-range: bytes 0-1023/1127595385
 --- one connection, 20 s
-bytes=1127595385 speed=92697279 B/s ttfb=0.228398s
+bytes=1127595385 speed=218757925 B/s ttfb=0.403827s
 --- three connections on three ranges, 20 s
-lane2 bytes=375865128 speed=90996475 B/s
-lane0 bytes=375865128 speed=88392452 B/s
-lane1 bytes=375865128 speed=72491380 B/s
+lane1 bytes=375865128 speed=137830996 B/s
+lane2 bytes=375865128 speed=108363856 B/s
+lane0 bytes=375865128 speed=76661938 B/s
