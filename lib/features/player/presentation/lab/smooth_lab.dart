@@ -292,6 +292,10 @@ class SmoothLab {
           await _page(p[1], p.length > 2 ? (double.tryParse(p[2]) ?? 6) : 6.0);
           continue;
         }
+        if (p.length >= 2 && p[0] == 'seek') {
+          await _seeks(p[1], p.length > 2 ? (int.tryParse(p[2]) ?? 3) : 3);
+          continue;
+        }
         if (p.length >= 2 && p[0] == 'pinch') {
           await _pinch(p[1], p.length > 2 ? (double.tryParse(p[2]) ?? 4) : 4.0);
           continue;
@@ -531,6 +535,35 @@ class SmoothLab {
     await act?.call('pinchend');
     if (CpuProbe.markEnd() == null) PlaybackLog.add('LAB frames pinch/$look: no window');
     await act?.call('fit');
+  }
+
+  /// Seeks made so far in this run: each goes somewhere new in the film,
+  /// so a look never lands where the proxy already holds the segments.
+  static int _seekCount = 0;
+
+  /// `seek:LOOK:N` — N jumps with LOOK's surface, 5 s apart; ExoEngine logs
+  /// each `exo picture after seek N ms`. WHY (29 Nov 2026): on the OPPO the
+  /// picture came back 718-2082 ms after a seek on the SurfaceView (Test
+  /// Lab's sixty-first, 46246697930) against 246-588 on the texture a day
+  /// before (the fifty-sixth); the realme the same both days. Two runs are
+  /// not an A/B (skill device-labs): alternate `seek:now:3 seek:tex:3 …` in
+  /// one.
+  static Future<void> _seeks(String look, int n) async {
+    await close?.call();
+    await _wait(400);
+    final asked = looks[look] ?? const <String, Object>{};
+    PlayerUi.labLook(asked);
+    await _native(asked);
+    await playing?.call(true);
+    await _wait(1500);
+    for (var i = 1; i <= n; i++) {
+      _seekCount++;
+      // The golden ratio's steps: spread over 8-91 % of the film, none twice.
+      final share = 0.08 + 0.83 * ((_seekCount * 0.6180339887) % 1.0);
+      final done = await act?.call('seek@${share.toStringAsFixed(3)}') ?? 'no player';
+      PlaybackLog.add('LAB seek $look $i/$n at=${share.toStringAsFixed(3)}: $done');
+      await _wait(5000);
+    }
   }
 
   static Future<void> _step(

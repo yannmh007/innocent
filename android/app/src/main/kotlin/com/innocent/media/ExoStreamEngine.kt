@@ -606,6 +606,8 @@ class ExoStreamEngine private constructor(
         filmRoot?.removeOnLayoutChangeListener(filmRelayout)
         filmRoot = null
         filmView = null
+        filmAt = null
+        filmPlaced = null
         if (v != null) (v.parent as? android.view.ViewGroup)?.removeView(v)
         if (filmShown) {
             filmShown = false
@@ -682,17 +684,44 @@ class ExoStreamEngine private constructor(
             }
             w = fw; h = fh; l = (vw - fw) / 2; t = (vh - fh) / 2
         }
-        val lp = v.layoutParams as android.widget.FrameLayout.LayoutParams
         val nw = w.coerceAtLeast(1)
         val nh = h.coerceAtLeast(1)
-        if (lp.width == nw && lp.height == nh && lp.leftMargin == l + dx && lp.topMargin == t + dy) return
-        lp.width = nw
-        lp.height = nh
-        lp.leftMargin = l + dx
-        lp.topMargin = t + dy
-        lp.gravity = android.view.Gravity.TOP or android.view.Gravity.START
-        v.layoutParams = lp
+        val key = intArrayOf(l + dx, t + dy, nw, nh, vw, vh, dx, dy)
+        if (filmPlaced?.contentEquals(key) == true) return
+        filmPlaced = key
+        filmAt = key.copyOf(4)
+        // Laid out once over Flutter's whole view, placed by its transform.
+        // A layout pass a step moved it before: on Test Lab's phones a pinch
+        // over the SurfaceView cost the realme 154 % of a core (the texture
+        // 97 %) and the OPPO drew 20.6 frames a second (58.4) — the
+        // fifty-ninth, 46241271699. A transform is the RenderThread's alone:
+        // since Android N it moves and scales the SurfaceView's surface with
+        // the frame it is drawn in (RenderNode's position listener maps the
+        // bounds through the transform), with no measure and no layout. The
+        // layout changes only with Flutter's view (a turn, picture in
+        // picture).
+        val lp = v.layoutParams as android.widget.FrameLayout.LayoutParams
+        if (lp.width != vw || lp.height != vh || lp.leftMargin != dx || lp.topMargin != dy) {
+            lp.width = vw
+            lp.height = vh
+            lp.leftMargin = dx
+            lp.topMargin = dy
+            lp.gravity = android.view.Gravity.TOP or android.view.Gravity.START
+            v.layoutParams = lp
+        }
+        v.pivotX = 0f
+        v.pivotY = 0f
+        v.scaleX = nw.toFloat() / vw
+        v.scaleY = nh.toFloat() / vh
+        v.translationX = l.toFloat()
+        v.translationY = t.toFloat()
     }
+
+    /** Where [layoutFilm] put the SurfaceView, in the root's px (l, t, w, h): its transform's result, not its layout. */
+    private var filmAt: IntArray? = null
+
+    /** [filmAt] and Flutter's view it was placed for (w, h, dx, dy): a placement already made is not made again. */
+    private var filmPlaced: IntArray? = null
 
     /**
      * The Screenshot shortcut while the film is on its SurfaceView (a
@@ -714,19 +743,24 @@ class ExoStreamEngine private constructor(
         val fv = PlayerWindow.flutterSurface(root)
         val vw = fv?.width ?: root.width
         val vh = fv?.height ?: root.height
-        val lp = v.layoutParams as android.widget.FrameLayout.LayoutParams
-        val l = lp.leftMargin
-        val t = lp.topMargin
+        // Where it is on screen: its transform places it (layoutFilm).
+        val at = filmAt
+        if (at == null || at[2] <= 0 || at[3] <= 0) {
+            result.success(null)
+            return
+        }
+        val l = at[0]
+        val t = at[1]
         val visL = maxOf(0, -l)
         val visT = maxOf(0, -t)
-        val visR = minOf(v.width, vw - l)
-        val visB = minOf(v.height, vh - t)
+        val visR = minOf(at[2], vw - l)
+        val visB = minOf(at[3], vh - t)
         if (visR <= visL || visB <= visT) {
             result.success(null)
             return
         }
-        val sx = vs.width.toDouble() / v.width
-        val sy = vs.height.toDouble() / v.height
+        val sx = vs.width.toDouble() / at[2]
+        val sy = vs.height.toDouble() / at[3]
         val src = android.graphics.Rect(
             Math.floor(visL * sx).toInt(), Math.floor(visT * sy).toInt(),
             Math.ceil(visR * sx).toInt().coerceAtMost(vs.width),
@@ -855,7 +889,7 @@ class ExoStreamEngine private constructor(
             // P1: where the film is drawn.
             "film" to (if (filmShown) "view" else if (filmOn) "to view" else "texture"),
             // Where its SurfaceView is, in the window's pixels (the lab's shots).
-            "filmRect" to filmView?.let { "${it.left},${it.top} ${it.width}x${it.height}" },
+            "filmRect" to filmView?.let { filmAt }?.let { "${it[0]},${it[1]} ${it[2]}x${it[3]}" },
         )
     }
 

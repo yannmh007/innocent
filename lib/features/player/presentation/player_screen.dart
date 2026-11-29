@@ -1344,7 +1344,6 @@ class _PlayerScreenState extends ConsumerState<PlayerScreen>
     // The film back on the texture (the in-app picture-in-picture window
     // may go on playing it), the route's listener off.
     _step('filmSurface', () {
-      _fingersDone?.cancel();
       _routeAnimation?.removeStatusListener(_routeStatus);
       final e = _filmEngine;
       _filmEngine = null;
@@ -2098,6 +2097,17 @@ class _PlayerScreenState extends ConsumerState<PlayerScreen>
     if (!mounted) return 'no screen';
     final c = ref.read(playerControllerProvider.notifier);
     AspectRatioMode mode() => ref.read(playerControllerProvider).aspectRatioMode;
+    // `seek@0.37`: a jump to that share of the film (SmoothLab's `seek:`
+    // steps — the OPPO's picture after a seek, the SurfaceView against the
+    // texture in one run).
+    if (what.startsWith('seek@')) {
+      final share = double.tryParse(what.substring(5));
+      final length = ref.read(playerControllerProvider).duration;
+      if (share == null || length <= Duration.zero) return 'no film to seek';
+      final to = Duration(milliseconds: (length.inMilliseconds * share).round());
+      await c.seek(to);
+      return 'seek to ${to.inSeconds} s';
+    }
     switch (what) {
       case 'fit':
       case 'stretch':
@@ -2128,16 +2138,13 @@ class _PlayerScreenState extends ConsumerState<PlayerScreen>
         c.onPinchEnd();
         return 'custom ${ref.read(playerControllerProvider).videoScale.toStringAsFixed(2)}x';
       case 'pinch+':
-        _fingersMove();
         c.onPinchUpdate(1.02);
         return 'pinch';
       case 'pinch-':
-        _fingersMove();
         c.onPinchUpdate(1 / 1.02);
         return 'pinch';
       case 'pinchend':
         c.onPinchEnd();
-        _fingersLift();
         return 'pinch end';
       case 'pan':
         c.onPanDelta(const Offset(-80, 30), MediaQuery.sizeOf(context));
@@ -2236,25 +2243,6 @@ class _PlayerScreenState extends ConsumerState<PlayerScreen>
 
   /// This screen's route is fully in (not opening, not leaving).
   bool _routeIn = true;
-
-  /// Two fingers zoom or move the picture (and a moment after): the film
-  /// rides the texture meanwhile (film_surface.dart).
-  bool _fingers = false;
-  Timer? _fingersDone;
-
-  void _fingersMove() {
-    _fingersDone?.cancel();
-    _fingersDone = null;
-    if (!_fingers && mounted) setState(() => _fingers = true);
-  }
-
-  void _fingersLift() {
-    _fingersDone?.cancel();
-    _fingersDone = Timer(const Duration(milliseconds: 400), () {
-      _fingersDone = null;
-      if (_fingers && mounted) setState(() => _fingers = false);
-    });
-  }
   Animation<double>? _routeAnimation;
 
   /// The film's frame is on its SurfaceView and this screen shows it:
@@ -2292,7 +2280,6 @@ class _PlayerScreenState extends ConsumerState<PlayerScreen>
       flip: state.isVerticalFlip,
       colourNeutral: ref.read(videoAdjustProvider).isNeutral,
       routeIn: _routeIn,
-      fingers: _fingers,
     );
   }
 
@@ -4057,21 +4044,12 @@ class _PlayerScreenState extends ConsumerState<PlayerScreen>
                 onLongPressStart: controller.onLongPressStart,
                 onLongPressEnd: controller.onLongPressEnd,
                 onLongPressMoveGlobal: controller.onLongPressDragSpeed,
-                onPinchUpdate: (d) {
-                  _fingersMove();
-                  controller.onPinchUpdate(d);
-                },
-                onPinchEnd: () {
-                  controller.onPinchEnd();
-                  _fingersLift();
-                },
+                onPinchUpdate: controller.onPinchUpdate,
+                onPinchEnd: controller.onPinchEnd,
                 // docs/player_gestures.md — MX's other gestures.
                 onDoubleTapStacked: (forward, count) => controller
                     .onDoubleTapStacked(forward: forward, count: count),
-                onPan: (delta, view) {
-                  _fingersMove();
-                  controller.onPanDelta(delta, view);
-                },
+                onPan: controller.onPanDelta,
                 onSpeedStart: controller.onSpeedGestureStart,
                 onSpeedSteps: controller.onSpeedGestureSteps,
                 onSpeedEnd: controller.onSpeedGestureEnd,

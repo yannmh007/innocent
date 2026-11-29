@@ -3614,6 +3614,17 @@ class MediaKitPlayerService implements VideoPlayerService, SlowEngine {
         .invokeMethod<int>('mpvSurface', <String, Object?>{'w': w, 'h': h});
     if (wid == null || wid == 0) return false;
     ExoEngine.labNative.value = true;
+    // Six re-sets for each switch, and the new output known BEFORE the
+    // decoder changes: the sixtieth (46244300146) spent all six on `mpvsv`
+    // and had none left for `mpvembed`, which media_kit then turned back to
+    // vo=gpu for good (Flutter drew 24.7 fps, its ImageReader 290 frames in
+    // 12 s: libmpv on the texture, measured under the name
+    // mediacodec_embed). Reset after the hwdec change, the video-params it
+    // brings would still find the old count and the old output.
+    _labMpvWid = wid;
+    _labMpvVo = embed ? 'mediacodec_embed' : 'gpu';
+    _labMpvSize = '${w}x$h';
+    _labMpvReapplied = 0;
     if (embed) {
       // MediaCodec must hand mpv its own frames for mediacodec_embed: the
       // decoder changes first (a new video-params, which media_kit answers
@@ -3621,21 +3632,21 @@ class MediaKitPlayerService implements VideoPlayerService, SlowEngine {
       await _setMpvProperty('hwdec', 'mediacodec');
       await Future<void>.delayed(const Duration(milliseconds: 2000));
     }
-    _labMpvWid = wid;
-    _labMpvVo = embed ? 'mediacodec_embed' : 'gpu';
-    // Six re-sets for each switch: the sixtieth (46244300146) spent all six
-    // on `mpvsv` (the decoder going mediacodec ↔ mediacodec-copy with each
-    // output, a new video-params each time) and had none left for
-    // `mpvembed`, which media_kit then turned back to vo=gpu for good.
-    _labMpvReapplied = 0;
-    _labMpvSize = '${w}x$h';
     await _labMpvApply();
     // media_kit puts its own surface and vo=gpu back on every new
     // video-params (android_video_controller/real.dart): the lab's output
     // is set again after each, up to six times (P1-E7 46138677180: the
     // emulator's GL failing there each time).
     _labMpvParamsSub ??= _player.stream.videoParams.listen((_) {
-      if (_labMpvVo == null || _labMpvReapplied >= 6) return;
+      if (_labMpvVo == null) return;
+      if (_labMpvReapplied >= 6) {
+        // Said, so a run shows it (the sixtieth did not).
+        if (_labMpvReapplied++ == 6) {
+          PlaybackLog.add('LAB native: libmpv\'s output taken back by '
+              'media_kit again, NOT set again (six already)');
+        }
+        return;
+      }
       _labMpvReapplied++;
       PlaybackLog.add('LAB native: libmpv\'s output taken back by media_kit '
           '($_labMpvReapplied), set again');

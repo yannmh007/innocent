@@ -12,13 +12,7 @@
 ///    SurfaceView does not take);
 ///  * the picture hidden (Video display off), before its size is known
 ///    (nowhere to place it), and while the player's route moves in or out
-///    (the route under it is drawn then, and would cover the film);
-///  * two fingers zooming or moving the picture ([fingers]): each step
-///    would move the SurfaceView by a layout pass — on Test Lab's phones a
-///    pinch on it cost the realme 154 % of a core against 97 % on the
-///    texture, and the OPPO drew 20.6 frames a second against 58.4 (the
-///    fifty-ninth, 46241271699). The film rides the texture while the
-///    fingers move and goes back when they let go.
+///    (the route under it is drawn then, and would cover the film).
 /// Night mode is a black layer over the picture, which works on both.
 bool filmSurfaceAllowed({
   required bool videoShown,
@@ -27,15 +21,8 @@ bool filmSurfaceAllowed({
   required bool flip,
   required bool colourNeutral,
   required bool routeIn,
-  bool fingers = false,
 }) =>
-    videoShown &&
-    sizeKnown &&
-    !mirror &&
-    !flip &&
-    colourNeutral &&
-    routeIn &&
-    !fingers;
+    videoShown && sizeKnown && !mirror && !flip && colourNeutral && routeIn;
 
 /// Night mode (picture) as MX 3.4.3 draws it: the picture at 40 %, every
 /// colour alike (the reference lab, run 45862946745: a white frame read 102

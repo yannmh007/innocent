@@ -63,22 +63,6 @@ void main() {
           reason: "Display's colour filters (the owner's word)");
     });
 
-    test('two fingers zooming or moving the picture: the texture', () {
-      expect(
-          filmSurfaceAllowed(
-            videoShown: true,
-            sizeKnown: true,
-            mirror: false,
-            flip: false,
-            colourNeutral: true,
-            routeIn: true,
-            fingers: true,
-          ),
-          isFalse,
-          reason: 'a pinch on the SurfaceView cost the realme 154 % '
-              '(texture 97 %), the OPPO 20.6 fps (texture 58.4)');
-    });
-
     test('nowhere to place it, or a route moving over it: the texture', () {
       expect(allowed(sizeKnown: false), isFalse);
       expect(allowed(videoShown: false), isFalse);
