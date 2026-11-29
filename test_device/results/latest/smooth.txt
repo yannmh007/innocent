@@ -1,0 +1,28 @@
+LAB smooth: 25 steps, display 60 Hz
+LAB cpu app 45% · 5.6fps · b90 15 r90 197 ms · late 54 · 60 Hz · gap 16 · 1.raster 23% | pool-thread 10% | .innocent.media 5% | RenderThread 2%
+LAB frames play/film/now n=18 fps=3.0 hz=60 build=1.1/32/57/57 raster=142/358/372/372 ms over16=18 (100.0%) · app 42% · 3.0fps · .innocent.media 14% | 1.raster 8% | DartWorker 5% | MediaCodec_loop 4% | ExoPlayer:Playb 3% | HeapTaskDaemon 2%
+LAB cpu app 26% · 0.9fps · b90 57 r90 372 ms · late 9 · 60 Hz · .innocent.media 8% | ExoPlayer:Playb 4% | 1.raster 3% | MediaCodec_loop 3% | DartWorker 2% | HwBinder:6638 2%
+LAB cpu app 10% · 0.4fps · b90 0.9 r90 65 ms · late 4 · 60 Hz · gap 17 · ExoPlayer:Playb 3% | MediaCodec_loop 2% | HwBinder:6638 2% | 1.raster 1%
+LAB cpu app 9% · 0.4fps · b90 0.9 r90 96 ms · late 3 · 60 Hz · ExoPlayer:Playb 2% | MediaCodec_loop 2% | 1.raster 1% | HwBinder:6638 1%
+LAB cpu app 10% · 0.5fps · b90 4.6 r90 117 ms · late 3 · 60 Hz · gap 17 · ExoPlayer:Playb 2% | MediaCodec_loop 2% | .innocent.media 2% | HwBinder:6638 1%
+LAB cpu app 8% · 0.0fps · .innocent.media 2% | MediaCodec_loop 2% | ExoPlayer:Playb 2% | HwBinder:6638 1%
+LAB cpu app 10% · 0.8fps · b90 1.0 r90 85 ms · late 6 · 60 Hz · gap 17 · ExoPlayer:Playb 3% | MediaCodec_loop 2% | HwBinder:6638 2%
+LAB cpu app 11% · 0.2fps · b90 3.0 r90 65 ms · late 1 · 60 Hz · gap 17 · ExoPlayer:Playb 3% | MediaCodec_loop 3% | HwBinder:6638 2% | RenderThread 1%
+LAB cpu app 30% · 2.3fps · b90 5.4 r90 267 ms · late 21 · 60 Hz · gap 17 · 1.raster 11% | .innocent.media 4% | RenderThread 4% | ExoPlayer:Playb 3% | MediaCodec_loop 3% | HwBinder:6638 2%
+LAB frames pinch/now n=36 fps=6.0 hz=60 build=0.8/6.3/78/78 raster=140/281/475/475 ms over16=36 (100.0%) · app 43% · 6.0fps · 1.raster 24% | RenderThread 8% | .innocent.media 3% | MediaCodec_loop 3% | ExoPlayer:Playb 2% | HwBinder:6638 2%
+LAB cpu app 52% · 14.0fps · b90 4.6 r90 135 ms · late 139 · 60 Hz · gap 17 · 1.raster 37% | MediaCodec_loop 4% | .innocent.media 3% | RenderThread 3% | HwBinder:6638 2% | ExoPlayer:Playb 2%
+LAB frames pinch/tex n=91 fps=15.1 hz=60 build=0.7/5.4/17/17 raster=57/78/219/219 ms over16=91 (100.0%) · app 53% · 15.1fps · 1.raster 40% | .innocent.media 4% | MediaCodec_loop 4% | ExoPlayer:Playb 2% | HwBinder:6638 2%
+LAB frames pinch/now n=34 fps=5.7 hz=60 build=0.7/5.5/47/47 raster=138/240/256/256 ms over16=34 (100.0%) · app 45% · 5.7fps · 1.raster 24% | RenderThread 12% | .innocent.media 3% | MediaCodec_loop 2% | HwBinder:6638 2% | ExoPlayer:Playb 1%
+LAB cpu app 38% · 7.5fps · b90 5.0 r90 226 ms · late 74 · 60 Hz · gap 17 · 1.raster 22% | RenderThread 7% | .innocent.media 3% | MediaCodec_loop 2% | HwBinder:6638 2% | ExoPlayer:Playb 1%
+LAB frames pinch/tex n=97 fps=16.1 hz=60 build=0.6/3.7/16/16 raster=56/73/100/100 ms over16=97 (100.0%) · app 62% · 16.1fps · 1.raster 44% | MediaCodec_loop 5% | .innocent.media 5% | HwBinder:6638 3% | ExoPlayer:Playb 2%
+LAB cpu app 50% · 16.4fps · b90 3.1 r90 74 ms · late 163 · 60 Hz · gap 17 · 1.raster 35% | MediaCodec_loop 5% | .innocent.media 4% | HwBinder:6638 3% | ExoPlayer:Playb 2%
+LAB frames play/film/now n=0 fps=0.0 · app 10% · 0.0fps · MediaCodec_loop 3% | ExoPlayer:Playb 3% | HwBinder:6638 2%
+LAB cpu app 10% · 0.2fps · b90 0.5 r90 25 ms · late 2 · 60 Hz · gap 17 · MediaCodec_loop 3% | ExoPlayer:Playb 3% | HwBinder:6638 2%
+LAB cpu app 30% · 1.0fps · b90 0.4 r90 55 ms · late 8 · 60 Hz · gap 17 · .innocent.media 12% | DartWorker 4% | ExoPlayer:Playb 3% | MediaCodec_loop 2% | HwBinder:6638 2% | flutter-worker- 2%
+LAB cpu app 50% · 16.5fps · b90 0.5 r90 66 ms · late 159 · 60 Hz · gap 17 · 1.raster 25% | .innocent.media 9% | MediaCodec_loop 4% | DartWorker 3% | HwBinder:6638 2% | ExoPlayer:Playb 2%
+LAB cpu app 30% · 8.3fps · b90 0.1 r90 66 ms · late 82 · 60 Hz · gap 17 · 1.raster 10% | .innocent.media 6% | MediaCodec_loop 3% | ExoPlayer:Playb 3% | HwBinder:6638 2% | DartWorker 2%
+LAB cpu app 25% · 3.3fps · b90 0.6 r90 89 ms · late 32 · 60 Hz · gap 17 · 1.raster 10% | MediaCodec_loop 3% | .innocent.media 3% | ExoPlayer:Playb 3% | HwBinder:6638 2%
+LAB cpu app 54% · 20.3fps · b90 0.1 r90 67 ms · late 202 · 60 Hz · gap 17 · 1.raster 25% | .innocent.media 12% | MediaCodec_loop 4% | DartWorker 3% | HwBinder:6638 2% | flutter-worker- 2%
+LAB smooth: done
+screenshots in MediaStore:
+Row: 0 _display_name=Innocent_1795947566516.png, relative_path=Pictures/Innocent/

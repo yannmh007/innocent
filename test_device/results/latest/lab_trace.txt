@@ -1,0 +1,278 @@
+LAB device kind=DeviceKind.phone sw=411.0
+LAB engine update ok ALREADY_UP_TO_DATE 2026.11.23 -> 2026.11.23
+LAB cpu app 19% · 0.2fps · b90 0.1 r90 988 ms · late 2 · 60 Hz · gap 5.0 · pool-thread 11% | 1.raster 6% | RenderThread 1%
+LAB phase smooth start
+LAB device kind=DeviceKind.phone sw=411.0
+LAB    0.0 LAB jump rule spare on (the build's own)
+LAB engine update ok ALREADY_UP_TO_DATE 2026.11.23 -> 2026.11.23
+LAB    5.8 LAB title: opening Big Buck Bunny
+LAB    6.9 play server granted in 1066 ms, 2 rungs
+LAB    6.9 play rung 360p 546 kbps (choice auto, measured - kbps)
+LAB hls start +0 ms: register
+LAB    6.9 stream lanes=6 peak=window
+LAB    6.9 stream cache: a new film, sealed
+LAB hls start +20 ms: rungs registered
+LAB hls start +21 ms: 360p head asked
+LAB    6.9 play through the ladder on ExoPlayer
+LAB    6.9 play: opening the player
+LAB    6.9 LAB smooth: 25 steps, display 60 Hz
+LAB insets stable l=0.0 t=48.761905670166016 r=0.0 b=48.0 padding l=0.0 t=48.76190476190476 r=0.0 b=48.0 bar=48.0
+LAB    7.0 mpv error [media_kit] error: property not found _setProperty(osc, 1)
+LAB insets stable l=0.0 t=48.761905670166016 r=0.0 b=48.0 padding l=0.0 t=48.76190476190476 r=0.0 b=0.0 bar=48.0
+LAB    7.2 hwdec -> auto
+LAB    7.2 open ladder (exo) start=0s autoplay=true rung=auto first=360
+LAB    7.2 wakelock playing=true bg=false priv=false pos=0ms
+LAB    7.2 open ok
+LAB hls start +296 ms: master asked
+LAB    7.3 LAB native: the film on texture, window see-through
+LAB insets stable l=0.0 t=48.761905670166016 r=0.0 b=48.0 padding l=0.0 t=48.76190476190476 r=0.0 b=0.0 bar=48.0
+LAB    7.6 stream index 0.0 MB at 0.0 MB
+LAB hls start +702 ms: 360p length checked
+LAB hls start +702 ms: 360p head/init asked
+LAB    7.8 fg stream: watching
+LAB hls start +958 ms: 360p index
+LAB    7.9 hls: 360p index, 299 segments, average 545, peak 2s 991, 10s 752, 20s 723 kbps
+LAB hls start +962 ms: master served
+LAB hls start +987 ms: 360p playlist asked
+LAB    7.9 hls: 360p playlist, 299 segments
+LAB hls start +991 ms: 240p head asked
+LAB hls start +992 ms: 360p playlist served
+LAB hls start +1140 ms: 360p head/init asked
+LAB    8.1 exo tracks 360,240 selected=2 adaptive=true peaks=723,388 kbps
+LAB    8.1 hls jump: answer 221 ms, first byte 223 ms, segment 453 ms (65536 B); conn kept 0 ms, wait 221 ms, before 0 ms, tries 1; no read cut, pool 1, never, the other never, last whole on it never
+LAB hls start +1156 ms: 360p head/init in
+LAB hls start +1177 ms: 360p head/init in
+LAB hls start +1241 ms: 360p segment asked
+LAB    8.2 exo rung 360p 600 kbps
+LAB    8.6 first frame 1585 ms
+LAB hls start +1675 ms: 360p segment in
+LAB    8.6 hls start (ms): rungs registered 20, 360p head asked 21, master asked 296, 360p length checked 702, 360p head/init asked 702, 360p index 958, master served 962, 360p playlist asked 987, 240p head asked 991, 360p playlist served 992, 360p head/init in 1156, 360p segment asked 1241, 360p segment in 1675
+LAB hls start +2045 ms: 360p segment asked
+LAB    9.4 stream index 0.0 MB at 0.0 MB
+LAB hls start +2504 ms: 240p head/init asked
+LAB    9.5 exo film on its own surface after 865 ms
+LAB hls start +2763 ms: 360p segment in
+LAB hls start +2801 ms: 360p segment asked
+LAB hls start +2967 ms: 360p segment in
+LAB cpu app 45% · 5.6fps · b90 15 r90 197 ms · late 54 · 60 Hz · gap 16 · 1.raster 23% | pool-thread 10% | .innocent.media 5% | RenderThread 2%
+LAB hls start +3078 ms: 360p segment asked
+LAB hls start +3217 ms: 360p segment in
+LAB hls start +3234 ms: 240p index
+LAB   10.1 hls: 240p index, 299 segments, average 292, peak 2s 509, 10s 393, 20s 377 kbps
+LAB hls start +3239 ms: 360p segment asked
+LAB hls start +3292 ms: 360p segment in
+LAB hls start +3315 ms: 360p segment asked
+LAB   10.2 hls jump: answer 701 ms, first byte 717 ms, segment 822 ms (65536 B); conn new 302 ms (dns 107, tcp 132, tls 62), wait 399 ms, before 0 ms, tries 1; no read cut, pool 2, never, the other reading, last whole on it never
+LAB hls start +3326 ms: 240p head/init in
+LAB hls start +3460 ms: 360p segment in
+LAB hls start +3468 ms: 360p segment asked
+LAB hls start +3525 ms: 360p segment in
+LAB   10.4 line 4049 kbps, in a read
+LAB hls start +3543 ms: 360p segment asked
+LAB hls start +3677 ms: 360p segment in
+LAB hls start +3710 ms: 360p segment asked
+LAB hls start +3721 ms: 360p segment in
+LAB hls start +3771 ms: 360p segment asked
+LAB hls start +3843 ms: 360p segment in
+LAB hls start +3957 ms: 360p segment asked
+LAB hls start +4045 ms: 360p segment in
+LAB   11.0 line 6607 kbps, a read
+LAB   11.0 measured 6607 kbps
+LAB hls start +4117 ms: 360p segment asked
+LAB hls start +4129 ms: 360p segment in
+LAB hls start +4417 ms: 360p segment asked
+LAB hls start +4490 ms: 360p segment in
+LAB hls start +4497 ms: 360p segment asked
+LAB hls start +4531 ms: 360p segment in
+LAB hls start +4658 ms: 360p segment asked
+LAB hls start +4696 ms: 360p segment in
+LAB hls start +4711 ms: 360p segment asked
+LAB hls start +4972 ms: 360p segment in
+LAB   13.5 line 10064 kbps, a read
+LAB   13.6 measured 10064 kbps
+LAB   14.1 preview pack: 149 pictures, header 490 ms
+LAB   14.1 preview pack header ahead: 490 ms (at +5 s, ahead 46070 ms)
+LAB   14.9 line 20485 kbps, a read
+LAB   14.9 measured 20485 kbps
+LAB frames play/film/now n=18 fps=3.0 hz=60 build=1.1/32/57/57 raster=142/358/372/372 ms over16=18 (100.0%) · app 42% · 3.0fps · .innocent.media 14% | 1.raster 8% | DartWorker 5% | MediaCodec_loop 4% | ExoPlayer:Playb 3% | HeapTaskDaemon 2%
+LAB   16.2 LAB shot fit film=view at 0,896 1080x608
+LAB   16.6 video ? ?x? hwdec=?(?) vo=? surf=producer fps=? drop=?/? thr=1
+LAB cpu app 26% · 0.9fps · b90 57 r90 372 ms · late 9 · 60 Hz · .innocent.media 8% | ExoPlayer:Playb 4% | 1.raster 3% | MediaCodec_loop 3% | DartWorker 2% | HwBinder:6638 2%
+LAB   24.2 screen crop x3.95
+LAB   24.2 LAB do crop: crop
+LAB   27.6 LAB shot crop film=view at -1593,0 4267x2400
+LAB   27.9 rebuffer start (ahead 47798 ms)
+LAB   28.0 rebuffer end 94 ms
+LAB cpu app 10% · 0.4fps · b90 0.9 r90 65 ms · late 4 · 60 Hz · gap 17 · ExoPlayer:Playb 3% | MediaCodec_loop 2% | HwBinder:6638 2% | 1.raster 1%
+LAB   32.6 screen original x0.59
+LAB   32.6 LAB do original: original
+LAB   34.5 rebuffer start (ahead 41632 ms)
+LAB   34.6 rebuffer end 52 ms
+LAB   36.0 LAB shot original film=view at 220,1020 640x360
+LAB   38.8 screen custom x1.00
+LAB   38.8 screen fit x1.00
+LAB   38.8 screen stretch x1.00
+LAB   38.8 LAB do stretch: stretch
+LAB   39.5 rebuffer start (ahead 37030 ms)
+LAB   39.6 rebuffer end 82 ms
+LAB cpu app 9% · 0.4fps · b90 0.9 r90 96 ms · late 3 · 60 Hz · ExoPlayer:Playb 2% | MediaCodec_loop 2% | 1.raster 1% | HwBinder:6638 1%
+LAB   41.4 rebuffer start (ahead 35717 ms)
+LAB   41.4 rebuffer end 26 ms
+LAB   42.2 LAB shot stretch film=view at 0,0 1080x2400
+LAB   45.5 rebuffer start (ahead 31974 ms)
+LAB   45.6 rebuffer end 25 ms
+LAB   48.8 rebuffer start (ahead 51144 ms)
+LAB   48.8 rebuffer end 53 ms
+LAB   49.2 fg stream: watching
+LAB cpu app 10% · 0.5fps · b90 4.6 r90 117 ms · late 3 · 60 Hz · gap 17 · ExoPlayer:Playb 2% | MediaCodec_loop 2% | .innocent.media 2% | HwBinder:6638 1%
+LAB   51.2 line 6208 kbps, in a read
+LAB   51.6 rebuffer start (ahead 58768 ms)
+LAB   51.6 rebuffer end 1 ms
+LAB   51.8 measured 6415 kbps
+LAB   53.9 rebuffer start (ahead 56701 ms)
+LAB   54.0 rebuffer end 147 ms
+LAB   56.7 rebuffer start (ahead 54374 ms)
+LAB   56.7 rebuffer end 47 ms
+LAB   57.1 rebuffer start (ahead 54118 ms)
+LAB   57.1 rebuffer end 61 ms
+LAB cpu app 8% · 0.0fps · .innocent.media 2% | MediaCodec_loop 2% | ExoPlayer:Playb 2% | HwBinder:6638 1%
+LAB   60.0 rebuffer start (ahead 51387 ms)
+LAB   60.0 rebuffer end 2 ms
+LAB   61.2 screen crop x3.95
+LAB   61.2 screen original x0.59
+LAB   61.2 screen custom x1.00
+LAB   61.2 screen fit x1.00
+LAB   61.2 LAB do fit: fit
+LAB   63.7 LAB do zoom: custom 1.61x
+LAB   67.0 LAB shot zoom film=view at -329,711 1737x977
+LAB   68.6 video ? ?x? hwdec=?(?) vo=? surf=producer fps=? drop=?/? thr=1
+LAB cpu app 10% · 0.8fps · b90 1.0 r90 85 ms · late 6 · 60 Hz · gap 17 · ExoPlayer:Playb 3% | MediaCodec_loop 2% | HwBinder:6638 2%
+LAB   70.4 LAB do pan: offset -80,0
+LAB   73.7 LAB shot pan film=view at -539,711 1737x977
+LAB   79.0 screenshot: the film's own surface (231027 B)
+LAB   79.0 screenshot: in the gallery (231027 B)
+LAB   79.0 LAB do shot: screenshot asked
+LAB cpu app 11% · 0.2fps · b90 3.0 r90 65 ms · late 1 · 60 Hz · gap 17 · ExoPlayer:Playb 3% | MediaCodec_loop 3% | HwBinder:6638 2% | RenderThread 1%
+LAB   81.5 LAB do fit: fit
+LAB   83.0 fg stream: watching
+LAB   83.8 line 20535 kbps, a read
+LAB   83.8 measured 20535 kbps
+LAB   84.5 LAB native: the film on view, window see-through
+LAB   87.1 rebuffer start (ahead 56742 ms)
+LAB   87.3 rebuffer end 153 ms
+LAB   87.8 rebuffer start (ahead 56379 ms)
+LAB   87.8 rebuffer end 1 ms
+LAB cpu app 30% · 2.3fps · b90 5.4 r90 267 ms · late 21 · 60 Hz · gap 17 · 1.raster 11% | .innocent.media 4% | RenderThread 4% | ExoPlayer:Playb 3% | MediaCodec_loop 3% | HwBinder:6638 2%
+LAB   91.1 rebuffer start (ahead 53094 ms)
+LAB   91.2 rebuffer end 6 ms
+LAB frames pinch/now n=36 fps=6.0 hz=60 build=0.8/6.3/78/78 raster=140/281/475/475 ms over16=36 (100.0%) · app 43% · 6.0fps · 1.raster 24% | RenderThread 8% | .innocent.media 3% | MediaCodec_loop 3% | ExoPlayer:Playb 2% | HwBinder:6638 2%
+LAB   91.8 LAB native: the film kept on the texture
+LAB   92.0 exo film on the texture after 72 ms
+LAB   93.3 LAB native: the film on texture, window see-through
+LAB cpu app 52% · 14.0fps · b90 4.6 r90 135 ms · late 139 · 60 Hz · gap 17 · 1.raster 37% | MediaCodec_loop 4% | .innocent.media 3% | RenderThread 3% | HwBinder:6638 2% | ExoPlayer:Playb 2%
+LAB frames pinch/tex n=91 fps=15.1 hz=60 build=0.7/5.4/17/17 raster=57/78/219/219 ms over16=91 (100.0%) · app 53% · 15.1fps · 1.raster 40% | .innocent.media 4% | MediaCodec_loop 4% | ExoPlayer:Playb 2% | HwBinder:6638 2%
+LAB  100.7 LAB native: the film free for its own surface
+LAB  100.9 exo film on its own surface after 226 ms
+LAB  102.2 LAB native: the film on view, window see-through
+LAB  104.9 rebuffer start (ahead 39990 ms)
+LAB  104.9 rebuffer end 65 ms
+LAB  106.8 rebuffer start (ahead 38544 ms)
+LAB  106.8 rebuffer end 4 ms
+LAB  109.1 rebuffer start (ahead 36347 ms)
+LAB  109.1 rebuffer end 1 ms
+LAB frames pinch/now n=34 fps=5.7 hz=60 build=0.7/5.5/47/47 raster=138/240/256/256 ms over16=34 (100.0%) · app 45% · 5.7fps · 1.raster 24% | RenderThread 12% | .innocent.media 3% | MediaCodec_loop 2% | HwBinder:6638 2% | ExoPlayer:Playb 1%
+LAB  109.5 LAB native: the film kept on the texture
+LAB  109.6 exo film on the texture after 35 ms
+LAB cpu app 38% · 7.5fps · b90 5.0 r90 226 ms · late 74 · 60 Hz · gap 17 · 1.raster 22% | RenderThread 7% | .innocent.media 3% | MediaCodec_loop 2% | HwBinder:6638 2% | ExoPlayer:Playb 1%
+LAB  111.0 LAB native: the film on texture, window see-through
+LAB frames pinch/tex n=97 fps=16.1 hz=60 build=0.6/3.7/16/16 raster=56/73/100/100 ms over16=97 (100.0%) · app 62% · 16.1fps · 1.raster 44% | MediaCodec_loop 5% | .innocent.media 5% | HwBinder:6638 3% | ExoPlayer:Playb 2%
+LAB  118.4 LAB native: the film free for its own surface
+LAB  118.7 exo film on its own surface after 287 ms
+LAB cpu app 50% · 16.4fps · b90 3.1 r90 74 ms · late 163 · 60 Hz · gap 17 · 1.raster 35% | MediaCodec_loop 5% | .innocent.media 4% | HwBinder:6638 3% | ExoPlayer:Playb 2%
+LAB  119.9 LAB native: the film on view, window see-through
+LAB frames play/film/now n=0 fps=0.0 · app 10% · 0.0fps · MediaCodec_loop 3% | ExoPlayer:Playb 3% | HwBinder:6638 2%
+LAB  126.5 LAB shot fit_after film=view at 0,896 1080x608
+LAB  128.2 LAB native: the film on view, window see-through
+LAB  129.7 jump fill start (ahead 0 ms)
+LAB  129.7 LAB seek now 1/2 at=0.593: seek to 353 s
+LAB cpu app 10% · 0.2fps · b90 0.5 r90 25 ms · late 2 · 60 Hz · gap 17 · MediaCodec_loop 3% | ExoPlayer:Playb 3% | HwBinder:6638 2%
+LAB  130.0 fg stream: watching
+LAB  130.1 exo picture after seek 384 ms
+LAB  130.2 hls jump: answer 269 ms, first byte 271 ms, segment 470 ms (182308 B); conn kept 0 ms, wait 269 ms, before 0 ms, tries 1; no read cut, pool 1, open, the other open, last whole on it 46.0 s ago
+LAB  130.4 jump fill end 650 ms
+LAB  131.0 measured 18295 kbps
+LAB  132.5 measured 20435 kbps
+LAB  133.7 measured 20560 kbps
+LAB  134.7 jump fill start (ahead 0 ms)
+LAB  134.7 LAB seek now 2/2 at=0.276: seek to 164 s
+LAB  135.1 exo picture after seek 331 ms
+LAB  135.1 hls jump: answer 238 ms, first byte 246 ms, segment 351 ms (135536 B); conn kept 0 ms, wait 238 ms, before 0 ms, tries 1; no read cut, pool 1, open, the other open, last whole on it 1.2 s ago
+LAB  135.1 jump fill end 397 ms
+LAB  135.9 measured 19418 kbps
+LAB  137.0 measured 19576 kbps
+LAB cpu app 30% · 1.0fps · b90 0.4 r90 55 ms · late 8 · 60 Hz · gap 17 · .innocent.media 12% | DartWorker 4% | ExoPlayer:Playb 3% | MediaCodec_loop 2% | HwBinder:6638 2% | flutter-worker- 2%
+LAB  140.1 LAB native: the film kept on the texture
+LAB  140.2 exo film on the texture after 49 ms
+LAB  141.7 LAB native: the film on texture, window see-through
+LAB  143.2 jump fill start (ahead 0 ms)
+LAB  143.2 LAB seek tex 1/2 at=0.789: seek to 470 s
+LAB  143.7 exo picture after seek 529 ms
+LAB  143.9 hls jump: answer 305 ms, first byte 323 ms, segment 621 ms (113763 B); conn kept 0 ms, wait 305 ms, before 0 ms, tries 1; no read cut, pool 2, open, the other open, last whole on it 6.3 s ago
+LAB  143.9 jump fill end 744 ms
+LAB  145.5 line 8581 kbps, a read
+LAB  145.5 measured 8581 kbps
+LAB  147.7 measured 9182 kbps
+LAB  148.2 jump fill start (ahead 0 ms)
+LAB  148.2 LAB seek tex 2/2 at=0.472: seek to 281 s
+LAB  148.5 exo picture after seek 372 ms
+LAB  148.6 hls jump: answer 226 ms, first byte 237 ms, segment 284 ms (95936 B); conn kept 0 ms, wait 226 ms, before 0 ms, tries 1; no read cut, pool 1, open, the other open, last whole on it 0.6 s ago
+LAB  148.6 jump fill end 422 ms
+LAB cpu app 50% · 16.5fps · b90 0.5 r90 66 ms · late 159 · 60 Hz · gap 17 · 1.raster 25% | .innocent.media 9% | MediaCodec_loop 4% | DartWorker 3% | HwBinder:6638 2% | ExoPlayer:Playb 2%
+LAB  150.2 measured 9782 kbps
+LAB  152.0 line 10987 kbps, a read
+LAB  152.0 measured 10987 kbps
+LAB  153.1 measured 12908 kbps
+LAB  153.6 LAB native: the film free for its own surface
+LAB  154.0 exo film on its own surface after 344 ms
+LAB  155.1 LAB native: the film on view, window see-through
+LAB  156.6 jump fill start (ahead 0 ms)
+LAB  156.6 LAB seek now 1/2 at=0.155: seek to 92 s
+LAB  156.7 exo picture after seek 63 ms
+LAB  156.7 jump fill end 110 ms
+LAB cpu app 30% · 8.3fps · b90 0.1 r90 66 ms · late 82 · 60 Hz · gap 17 · 1.raster 10% | .innocent.media 6% | MediaCodec_loop 3% | ExoPlayer:Playb 3% | HwBinder:6638 2% | DartWorker 2%
+LAB  161.6 jump fill start (ahead 0 ms)
+LAB  161.6 LAB seek now 2/2 at=0.668: seek to 398 s
+LAB  161.7 exo picture after seek 82 ms
+LAB  161.7 jump fill end 83 ms
+LAB  162.2 fg stream: watching
+LAB  162.3 hls jump: answer 274 ms, first byte 276 ms, segment 353 ms (151077 B); conn kept 0 ms, wait 274 ms, before 0 ms, tries 1; no read cut, pool 1, open, the other open, last whole on it 8.9 s ago
+LAB  162.9 line 22580 kbps, a read
+LAB  162.9 measured 22580 kbps
+LAB  167.0 LAB native: the film kept on the texture
+LAB  167.1 exo film on the texture after 54 ms
+LAB  168.5 LAB native: the film on texture, window see-through
+LAB cpu app 25% · 3.3fps · b90 0.6 r90 89 ms · late 32 · 60 Hz · gap 17 · 1.raster 10% | MediaCodec_loop 3% | .innocent.media 3% | ExoPlayer:Playb 3% | HwBinder:6638 2%
+LAB  170.0 jump fill start (ahead 0 ms)
+LAB  170.0 LAB seek tex 1/2 at=0.351: seek to 209 s
+LAB  170.2 exo picture after seek 152 ms
+LAB  170.2 jump fill end 176 ms
+LAB  170.7 hls jump: answer 287 ms, first byte 301 ms, segment 418 ms (125411 B); conn kept 0 ms, wait 287 ms, before 0 ms, tries 1; no read cut, pool 1, open, the other open, last whole on it 7.5 s ago
+LAB  172.6 line 7823 kbps, in a read
+LAB  172.8 measured 7836 kbps
+LAB  174.2 line 13604 kbps, a read
+LAB  174.2 measured 13604 kbps
+LAB  175.0 jump fill start (ahead 0 ms)
+LAB  175.0 LAB seek tex 2/2 at=0.864: seek to 515 s
+LAB  175.3 exo picture after seek 222 ms
+LAB  175.3 jump fill end 223 ms
+LAB  175.7 hls jump: answer 255 ms, first byte 260 ms, segment 349 ms (124619 B); conn kept 0 ms, wait 255 ms, before 0 ms, tries 1; no read cut, pool 2, open, the other open, last whole on it 1.2 s ago
+LAB  177.3 line 10192 kbps, a read
+LAB  177.3 measured 10192 kbps
+LAB  179.3 measured 9019 kbps
+LAB cpu app 54% · 20.3fps · b90 0.1 r90 67 ms · late 202 · 60 Hz · gap 17 · 1.raster 25% | .innocent.media 12% | MediaCodec_loop 4% | DartWorker 3% | HwBinder:6638 2% | flutter-worker- 2%
+LAB  180.0 LAB native: the film free for its own surface
+LAB  180.3 exo film on its own surface after 217 ms
+LAB  181.6 LAB native: the film on view, window see-through
+LAB  181.6 LAB smooth: done
+LAB cpu app 12% · 1.0fps · b90 0.5 r90 133 ms · late 10 · 60 Hz · gap 17 · ExoPlayer:Playb 3% | MediaCodec_loop 3% | HwBinder:6638 2% | 1.raster 2%
+LAB phase smooth end

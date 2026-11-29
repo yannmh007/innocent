@@ -1,0 +1,8 @@
+9_p1_01_fit.png: 1080x2400 · film box 0,896 1080x608 · luma 133 · film on view · in its rect 0,896 1080x608: luma 133, outside 0 · bands top 0 middle 162 bottom 0
+9_p1_02_crop.png: 1080x2400 · film box 0,0 1080x2400 · luma 143 · film on view · in its rect -1593,0 4267x2400: luma 143 · bands top 171 middle 129 bottom 106
+9_p1_03_original.png: 1080x2400 · film box 220,1020 640x360 · luma 125 · film on view · in its rect 220,1020 640x360: luma 125, outside 0 · bands top 0 middle 124 bottom 0
+9_p1_04_stretch.png: 1080x2400 · film box 0,0 1080x2400 · luma 78 · film on view · in its rect 0,0 1080x2400: luma 78 · bands top 77 middle 24 bottom 121
+9_p1_05_zoom.png: 1080x2400 · film box 0,712 1080x976 · luma 116 · film on view · in its rect -329,711 1737x977: luma 116, outside 0 · bands top 0 middle 128 bottom 0
+9_p1_06_pan.png: 1080x2400 · film box 0,712 1080x976 · luma 178 · film on view · in its rect -539,711 1737x977: luma 178, outside 0 · bands top 0 middle 187 bottom 0
+9_p1_07_fit_after.png: 1080x2400 · film box 0,896 1080x608 · luma 196 · film on view · in its rect 0,896 1080x608: luma 196, outside 0 · bands top 0 middle 201 bottom 0
+9_shortcut_Innocent_1795947566516.png: 399x361 · film box 0,0 400x362 · luma 137 · bands top 96 middle 185 bottom 177

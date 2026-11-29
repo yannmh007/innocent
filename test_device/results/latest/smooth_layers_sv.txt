@@ -1,0 +1,62 @@
+Display identification data:
+Display 4619827259835644672 (HWC display 0): port=0 pnpId=GGL displayName="EMU_display_0"
+Display 4619827259835644672 color modes:
+FrameRateOverrides=
+    setFrameRate=
+        (uid, frameRate)={10192, 60.00 Hz}
+	Refresh Rate Map:
+* Layer 0x73cae93aff60 (c643816 ActivityRecordInputSink com.innocent.media/.MainActivity#210)
+* Layer 0x73cae93ad1d0 (ActivityRecord{6c6c597 u0 com.innocent.media/.MainActivity#206)
+* Layer 0x73cae93a1b90 (74a46bd com.innocent.media/com.innocent.media.MainActivity#213)
+* Layer 0x73cae93992e0 (Background for SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#226)
+* Layer 0x73cae939c070 (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#224)
+* Layer 0x73cae93b2cf0 (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#225)
+* Layer 0x73cae938af10 (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#218)
+* Layer 0x73cae93be330 (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#219)
+* Layer 0x73cae93bb5a0 (com.innocent.media/com.innocent.media.MainActivity#214)
+* Layer 0x73cae93a4920 (Bounds for - com.innocent.media/com.innocent.media.MainActivity#217)
+Display 4619827259835644672
+    activeMode=60.00 Hz (60.00 Hz)
+        {id=0, hwcId=0, resolution=1080x2400, refreshRate=60.00 Hz, dpi=420.00x420.00, group=0}
+    frameRateOverrideConfig=Enabled
+Display 4619827259835644672 (physical, "EMU_display_0")
+  - Output Layer 0x73cba925eb50(SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#225)
+  - Output Layer 0x73cba9265f30(SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#219)
+  - Output Layer 0x73cba9264be0(com.innocent.media/com.innocent.media.MainActivity#214)
+EGL_ANDROID_front_buffer_auto_refresh EGL_ANDROID_get_native_client_buffer EGL_ANDROID_presentation_time EGL_EXT_surface_CTA861_3_metadata EGL_EXT_surface_SMPTE2086_metadata EGL_KHR_get_all_proc_addresses EGL_KHR_swap_buffers_with_damage EGL_ANDROID_get_frame_timestamps EGL_ANDROID_image_native_buffer EGL_ANDROID_native_fence_sync EGL_ANDROID_recordable EGL_KHR_create_context EGL_KHR_fence_sync EGL_KHR_gl_texture_2D_image EGL_KHR_image EGL_KHR_image_base 
+  refresh-rate              : 60.00 Hz
+Display 4619827259835644672 (active) HWC layers:
+ SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#225
+ SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#219
+ com.innocent.media/com.innocent.media.MainActivity#214
++ Layer (c643816 ActivityRecordInputSink com.innocent.media/.MainActivity#210) uid=1000
+      parent=ActivityRecord{6c6c597 u0 com.innocent.media/.MainActivity#206
++ Layer (ActivityRecord{6c6c597 u0 com.innocent.media/.MainActivity#206) uid=1000
++ Layer (74a46bd com.innocent.media/com.innocent.media.MainActivity#213) uid=1000
+      parent=ActivityRecord{6c6c597 u0 com.innocent.media/.MainActivity#206
++ Layer (Background for SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#220) uid=10192
+      parent=SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#218
+      zOrderRelativeOf=com.innocent.media/com.innocent.media.MainActivity#214
++ Layer (Background for SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#226) uid=10192
+      parent=SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#224
+      zOrderRelativeOf=com.innocent.media/com.innocent.media.MainActivity#214
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#224) uid=10192
+      parent=Bounds for - com.innocent.media/com.innocent.media.MainActivity#217
+      zOrderRelativeOf=com.innocent.media/com.innocent.media.MainActivity#214
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#225) uid=10192
+      parent=SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#224
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#218) uid=10192
+      parent=Bounds for - com.innocent.media/com.innocent.media.MainActivity#217
+      zOrderRelativeOf=com.innocent.media/com.innocent.media.MainActivity#214
++ Layer (SurfaceView[com.innocent.media/com.innocent.media.MainActivity](BLAST)#219) uid=10192
+      parent=SurfaceView[com.innocent.media/com.innocent.media.MainActivity]#218
++ Layer (com.innocent.media/com.innocent.media.MainActivity#214) uid=10192
+      parent=74a46bd com.innocent.media/com.innocent.media.MainActivity#213
++ Layer (Bounds for - com.innocent.media/com.innocent.media.MainActivity#217) uid=10192
+      parent=com.innocent.media/com.innocent.media.MainActivity#214
+      parent=ActivityRecord{6c6c597 u0 com.innocent.media/.MainActivity#206
+      zOrderRelativeOf=74a46bd com.innocent.media/com.innocent.media.MainActivity#213
+Layer Splash Screen com.innocent.media#208 (contains buffer) pid:838 uid:10168 handleAlive
+Layer Splash Screen com.innocent.media#178 (contains buffer) pid:838 uid:10168 handleAlive
+Layer Surface(name=74a46bd com.innocent.media/com.innocent.media.MainActivity)/@0xffdd7ba - animation-leash of starting_reveal#221 pid:519 uid:1000 handleAlive
+Layer Surface(name=28283da com.innocent.media/com.innocent.media.MainActivity)/@0x64deed0 - animation-leash of starting_reveal#191 pid:519 uid:1000 handleAlive
