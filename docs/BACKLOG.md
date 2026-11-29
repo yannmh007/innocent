@@ -16,6 +16,22 @@ Newest first within each group; tick an item by deleting it in the commit that
 does it.
 
 ### WHERE THINGS STAND — read first in a new session (20 Nov 2026)
+- **29 Nov: BEYOND MX, SESSION 4 — P1 ON THE PHONES (branch only;
+  docs/handoff_2026_11_30_beyond_mx_p4.md)**. Test Lab (the day's five):
+  fifty-ninth 46241271699 — the film on its own SurfaceView, app CPU realme
+  33-42 % (texture 62-85 %, 1.64.90's opaque window 59 %), OPPO ~36 % (52-57,
+  63); Flutter 0 fps over the film; moves 13-249 ms, no drops; PixelCopy
+  screenshot 1.4-1.5 MB. FOUND: a pinch over it cost the realme 154 % and
+  the OPPO 20.6 fps (58.4 on the texture) — a layout pass a step; THE
+  OWNER CHOSE a transform: the SurfaceView laid out once, placed by
+  scale/translation (a1840ada; 9142465f's texture-during-pinch undone).
+  Sixtieth 46244300146: libmpv texture 47 %, GL SurfaceView 40 %;
+  mediacodec_embed not measured (a lab counter, fixed). Sixty-first
+  46246697930: P0 16 PASS 1 SKIP both; FOUND: the OPPO's picture after a
+  seek 718-2082 ms on the SurfaceView against 246-588 on 1.64.90 (two
+  runs: the A/B is on 30 Nov, SmoothLab `seek:`). Device lab P1-E14
+  46250041369 (the emulator): every film box where computed (Fit, Crop, 100 %, Stretch, zoom, pan), PixelCopy of a zoomed film, a pinch 6.0 fps on the surface (3.0 on the layout pass, P1-E6) against 15-16 on the texture, seeks no slower on the surface. Next: Test Lab 30 Nov (handoff p4 §3),
+  then "release" when the owner says so.
 - **28 Nov (afternoon): BEYOND MX, SESSION 3 — P1 IN PRODUCTION (branch
   only; docs/handoff_2026_11_29_beyond_mx_p3.md)**. Built: an ExoPlayer
   film on Android's own SurfaceView under Flutter's see-through surface

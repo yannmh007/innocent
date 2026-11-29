@@ -153,6 +153,13 @@ Both run only on non-main branches, started by pushing their config file.
   a run is one.
   Count the day's tests before a push (cloud.env's dated comments since
   07:00 UTC): a sixth is refused, and the run is wasted (19 Nov).
+  **Count them on the remote branch, fetched just before the push**, and
+  set no reminder (send_later) for work a handoff gives the next session:
+  on 29 Nov session 3's 08:06 reminder woke it while the owner opened
+  session 4 with the same plan; both wrote the fifty-ninth, session 4's
+  push was refused only because it was not a fast forward. Another
+  session's note waits for its turn to end; `send_message` with priority
+  `now` stops it (do that only on the owner's word).
 - **A push of the lab workflows themselves starts the labs.** device-lab.yml
   and device-cloud.yml are in their own `paths:`, so a change to either (an
   action pin bumped, 21 Nov: run 44887248300) starts the device lab with
