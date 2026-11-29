@@ -3,24 +3,16 @@ Have questions, feedback, or issues? Get support by visiting:
   https://firebase.google.com/support/
 
 Uploading [app.apk] to Firebase Test Lab...
-Raw results will be stored in your GCS bucket at [https://console.developers.google.com/storage/browser/test-lab-a83h77c3x52vk-yvsvq7a2052yz/innocent/46244300146/]
+Raw results will be stored in your GCS bucket at [https://console.developers.google.com/storage/browser/test-lab-a83h77c3x52vk-yvsvq7a2052yz/innocent/46246697930/]
 
-Test [matrix-3mjk0hfij7al0] has been created in the Google Cloud.
+Test [matrix-2f35la3mu0xh7] has been created in the Google Cloud.
 Creating individual test executions...
-.............................................................done.
-Firebase Test Lab will execute your game-loop test on 1 device(s). More devices may be added later if flaky test attempts are specified.
+...............................................done.
+Firebase Test Lab will execute your game-loop test on 2 device(s). More devices may be added later if flaky test attempts are specified.
 
-Test results will be streamed to [ https://console.firebase.google.com/project/innocent-lab/testlab/histories/bh.d8fc1d97699ac8b0/matrices/7521864889032403173 ].
-08:59:40 Test is Pending
-09:00:28 Firebase Test Lab is deprecated and will be fully shut down on September 30, 2027. To maintain your testing workflows, you can migrate to the Developer Device Platform on Google Cloud. See the Developer Device Platform Migration Guide (https://docs.cloud.google.com/developer-device-platform/device-run/migrate) and FAQ (https://docs.cloud.google.com/developer-device-platform/troubleshooting) for more details.
-09:00:28 Starting attempt 1.
-09:00:28 Test is Running
-09:04:54 Done. Test time = 185 (secs)
-09:04:54 Starting results processing. Attempt: 1
-09:04:54 Completed results processing. Time taken = 7 (secs)
-09:04:54 Test is Finished
-
+Test results will be streamed to [ https://console.firebase.google.com/project/innocent-lab/testlab/histories/bh.d8fc1d97699ac8b0/matrices/4712562488434016321 ].
+09:28:17 Test matrix status: Pending:2 09:28:29 Test matrix status: Pending:2 09:28:41 Test matrix status: Pending:2 09:28:53 Test matrix status: Pending:2 09:29:06 Test matrix status: Pending:1 Running:1 09:29:18 Test matrix status: Running:2           09:29:30 Test matrix status: Running:2           09:29:42 Test matrix status: Running:2           09:29:54 Test matrix status: Running:2           09:30:06 Test matrix status: Running:2           09:30:19 Test matrix status: Running:2           09:30:31 Test matrix status: Running:2           09:30:43 Test matrix status: Running:2           09:30:55 Test matrix status: Running:2           09:31:07 Test matrix status: Running:2           09:31:19 Test matrix status: Running:2           09:31:31 Test matrix status: Running:2           09:31:44 Test matrix status: Running:2           09:31:56 Test matrix status: Running:2           09:32:08 Test matrix status: Running:2           09:32:20 Test matrix status: Running:2           09:32:32 Test matrix status: Running:2           09:32:44 Test matrix status: Running:2           09:32:56 Test matrix status: Running:2           09:33:08 Test matrix status: Running:2           09:33:21 Test matrix status: Running:2           09:33:33 Test matrix status: Running:2           09:33:45 Test matrix status: Running:2           09:33:57 Test matrix status: Running:2           09:34:09 Test matrix status: Running:2           09:34:21 Test matrix status: Running:2           09:34:34 Test matrix status: Running:2           09:34:46 Test matrix status: Running:2           09:34:58 Test matrix status: Running:2           09:35:10 Test matrix status: Running:2           09:35:22 Test matrix status: Running:2           09:35:34 Test matrix status: Running:2           09:35:46 Test matrix status: Running:2           09:35:59 Test matrix status: Running:2           09:36:11 Test matrix status: Running:2           09:36:23 Test matrix status: Finished:2          
 Game-loop testing complete.
 
-More details are available at [ https://console.firebase.google.com/project/innocent-lab/testlab/histories/bh.d8fc1d97699ac8b0/matrices/7521864889032403173 ].
+More details are available at [ https://console.firebase.google.com/project/innocent-lab/testlab/histories/bh.d8fc1d97699ac8b0/matrices/4712562488434016321 ].
 exit 0

@@ -1,0 +1,401 @@
+LAB scenario 3 surfaceProducer=null
+LAB device kind=DeviceKind.phone sw=360.0
+LAB    0.0 LAB script: catalogue title
+LAB    0.0 LAB jump rule spare on (Test Lab: the jumps in Auto alternate)
+LAB    4.8 LAB title: opening Sintel
+LAB    5.8 play server granted in 1049 ms, 4 rungs
+LAB    5.8 play rung 480p 912 kbps (choice auto, measured - kbps)
+LAB hls start +0 ms: register
+LAB    5.8 stream lanes=6 peak=window
+LAB    5.9 stream cache: a new film, sealed
+LAB hls start +49 ms: rungs registered
+LAB hls start +49 ms: 480p head asked
+LAB    5.9 play through the ladder on ExoPlayer
+LAB    5.9 play: opening the player
+LAB    5.9 mpv error [media_kit] error: property not found _setProperty(osc, 1)
+LAB insets stable l=0.0 t=35.66666793823242 r=0.0 b=44.0 padding l=0.0 t=35.666666666666664 r=0.0 b=44.0 bar=44.0
+LAB insets stable l=0.0 t=35.66666793823242 r=0.0 b=44.0 padding l=0.0 t=35.666666666666664 r=0.0 b=44.0 bar=44.0
+LAB    6.0 hwdec -> auto
+LAB    6.1 open ladder (exo) start=0s autoplay=true rung=auto first=480
+LAB    6.2 wakelock playing=true bg=false priv=false pos=0ms
+LAB    6.2 open ok
+LAB hls start +508 ms: master asked
+LAB insets stable l=0.0 t=35.66666793823242 r=0.0 b=44.0 padding l=0.0 t=35.666666666666664 r=0.0 b=0.0 bar=44.0
+LAB engine update ok ALREADY_UP_TO_DATE 2026.11.23 -> 2026.11.23
+LAB    7.4 stream index 0.0 MB at 0.0 MB
+LAB hls start +1541 ms: 480p length checked
+LAB hls start +1542 ms: 480p head/init asked
+LAB    7.7 fg stream: watching
+LAB hls start +1885 ms: 480p index
+LAB    7.7 hls: 480p index, 444 segments, average 912, peak 2s 1591, 10s 1224, 20s 1174 kbps
+LAB hls start +1887 ms: master served
+LAB hls start +1902 ms: 480p playlist asked
+LAB    7.7 hls: 480p playlist, 444 segments
+LAB hls start +1905 ms: 360p head asked
+LAB hls start +1905 ms: 720p head asked
+LAB hls start +1911 ms: 480p playlist served
+LAB    7.8 hls jump: answer 313 ms, first byte 321 ms, segment 392 ms (65536 B); conn kept 0 ms, wait 313 ms, before 0 ms, tries 1; no read cut, pool 1, never, the other never, last whole on it never
+LAB hls start +1935 ms: 480p head/init in
+LAB    7.9 exo tracks 480,720,360,240 selected=4 adaptive=true peaks=1174,2168,745,394 kbps
+LAB hls start +2089 ms: 480p head/init asked
+LAB hls start +2103 ms: 480p head/init in
+LAB hls start +2139 ms: 480p segment asked
+LAB hls start +2147 ms: 480p segment in
+LAB    8.0 hls start (ms): rungs registered 49, 480p head asked 49, master asked 508, 480p length checked 1541, 480p head/init asked 1542, 480p index 1885, master served 1887, 480p playlist asked 1902, 360p head asked 1905, 720p head asked 1905, 480p playlist served 1911, 480p head/init in 1935, 480p segment asked 2139, 480p segment in 2147
+LAB    8.2 exo rung 480p 1000 kbps
+LAB hls start +2593 ms: 480p segment asked
+LAB    8.6 first frame 2619 ms
+LAB    8.7 exo film on its own surface after 142 ms
+LAB hls start +2994 ms: 480p segment in
+LAB hls start +3043 ms: 480p segment asked
+LAB hls start +3105 ms: 480p segment in
+LAB hls start +3121 ms: 480p segment asked
+LAB hls start +3241 ms: 480p segment in
+LAB hls start +3249 ms: 480p segment asked
+LAB hls start +3310 ms: 480p segment in
+LAB hls start +3321 ms: 480p segment asked
+LAB    9.2 stream index 0.0 MB at 0.0 MB
+LAB hls start +3353 ms: 360p head/init asked
+LAB hls start +3407 ms: 480p segment in
+LAB hls start +3423 ms: 480p segment asked
+LAB hls start +3511 ms: 480p segment in
+LAB hls start +3523 ms: 480p segment asked
+LAB hls start +3559 ms: 480p segment in
+LAB hls start +3563 ms: 480p segment asked
+LAB hls start +3614 ms: 480p segment in
+LAB hls start +3621 ms: 480p segment asked
+LAB    9.5 line 23596 kbps, a read
+LAB    9.5 measured 23596 kbps
+LAB hls start +3664 ms: 480p segment in
+LAB hls start +3680 ms: 720p playlist asked
+LAB    9.6 stream index 0.0 MB at 0.0 MB
+LAB hls start +3759 ms: 720p head/init asked
+LAB cpu app 95% · 16.4fps · b90 4.6 r90 12 ms · late 13 · 60 Hz · gap 8.6 · pool-thread 42% | .innocent.media 15% | io.worker. 10% | 1.raster 6% | ExoPlayer:Playb 3% | mali-cmar-backe 3%
+LAB hls start +4071 ms: 720p index
+LAB    9.9 hls: 720p index, 444 segments, average 1683, peak 2s 3052, 10s 2317, 20s 2212 kbps
+LAB    9.9 hls: 720p playlist, 444 segments
+LAB hls start +4075 ms: 720p playlist served
+LAB    9.9 hls jump: answer 297 ms, first byte 301 ms, segment 339 ms (65536 B); conn kept 0 ms, wait 296 ms, before 0 ms, tries 1; no read cut, pool 1, open, the other reading, last whole on it 0.1 s ago
+LAB hls start +4100 ms: 720p head/init in
+LAB hls start +4117 ms: 720p head/init asked
+LAB hls start +4120 ms: 720p head/init in
+LAB hls start +4129 ms: 720p segment asked
+LAB hls start +4159 ms: 360p index
+LAB   10.0 hls: 360p index, 444 segments, average 578, peak 2s 976, 10s 754, 20s 725 kbps
+LAB   10.0 hls jump: answer 790 ms, first byte 794 ms, segment 856 ms (65536 B); conn new 135 ms (dns 12, tcp 49, tls 74), wait 655 ms, before 0 ms, tries 1; no read cut, pool 2, never, the other reading, last whole on it never
+LAB hls start +4210 ms: 360p head/init in
+LAB   11.9 hls jump: answer 977 ms, first byte 1732 ms, segment 1925 ms (364903 B); conn kept 0 ms, wait 977 ms, before 0 ms, tries 1; no read cut, pool 1, open, the other reading, last whole on it 0.0 s ago
+LAB hls start +6055 ms: 720p segment in
+LAB hls start +6073 ms: 720p segment asked
+LAB hls start +6166 ms: 720p segment in
+LAB   12.5 line 10740 kbps, a read
+LAB   12.5 measured 10740 kbps
+LAB   13.5 line 26092 kbps, a read
+LAB   13.5 measured 26092 kbps
+LAB   14.0 jump fill start (ahead 0 ms)
+LAB   14.2 exo rung 720p 2000 kbps
+LAB   14.2 line 12701 kbps, a read
+LAB   14.8 preview pack: 222 pictures, header 1239 ms
+LAB   14.8 preview pack header ahead: 1239 ms (at +5 s, ahead 38899 ms)
+LAB   16.0 exo picture after seek 2082 ms
+LAB   16.2 hls jump: answer 1070 ms, first byte 1726 ms, segment 2065 ms (537551 B); conn kept 0 ms, wait 1070 ms, before 2 ms, tries 1; a read cut, pool 2, open, the other reading, last whole on it 0.7 s ago
+LAB   16.3 jump fill end 2338 ms
+LAB   16.6 video ? ?x? hwdec=?(?) vo=? surf=producer fps=? drop=?/? thr=4
+LAB   16.7 measured 11765 kbps
+LAB   17.7 LAB check seek PASS want=355 got=356 ready=255 ms playing=yes, moving by 2770 ms frozen=2400 ms engine=exo rung=720p
+LAB   17.7 exo steer quality target=240 made=1 rungs=[720, 480, 360, 240] picks=240
+LAB   17.7 quality -> 240 on the ladder (no reopen)
+LAB   18.4 measured 12246 kbps
+LAB   18.6 stream index 0.0 MB at 0.0 MB
+LAB   19.3 hls: 240p index, 444 segments, average 306, peak 2s 507, 10s 394, 20s 380 kbps
+LAB   19.3 hls: 240p playlist, 444 segments
+LAB   19.3 hls jump: answer 618 ms, first byte 622 ms, segment 653 ms (65536 B); conn kept 0 ms, wait 618 ms, before 0 ms, tries 1; no read cut, pool 1, open, the other open, last whole on it 0.3 s ago
+LAB   19.3 exo rung 240p 300 kbps
+LAB cpu app 82% · 12.8fps · b90 1.3 r90 5.6 ms · late 3 · 60 Hz · gap 16 · .innocent.media 26% | ExoPlayer:Playb 11% | MediaCodec_loop 9% | DartWorker 8% | HwBinder:26050_ 5% | flutter-worker- 4%
+LAB   19.7 LAB check quality->240 PASS want=357 got=357 ready=763 ms playing=yes, moving by 1018 ms frozen=201 ms engine=exo rung=240p
+LAB   19.7 LAB check shown 240p after 2019 ms
+LAB   19.7 jump fill start (ahead 0 ms)
+LAB   20.0 hls jump: answer 548 ms, first byte 593 ms, segment 630 ms (75316 B); conn kept 0 ms, wait 548 ms, before 0 ms, tries 1; no read cut, pool 1, open, the other open, last whole on it 0.0 s ago
+LAB   20.4 hls jump: answer 351 ms, first byte 359 ms, segment 390 ms (90078 B); conn kept 0 ms, wait 351 ms, before 6 ms, tries 1; a read cut, pool 2, open, the other reading, last whole on it 3.3 s ago
+LAB   20.5 exo picture after seek 723 ms
+LAB   20.5 jump fill end 732 ms
+LAB   21.0 line 27060 kbps, a read
+LAB   21.0 measured 27060 kbps
+LAB   22.0 LAB check skip+30 PASS want=389 got=390 ready=507 ms playing=yes, moving by 1265 ms frozen=400 ms engine=exo rung=240p
+LAB   22.0 measured 24385 kbps
+LAB   22.0 exo tracks 480,720,360,240 selected=4 adaptive=true peaks=1174,2168,745,394 kbps
+LAB   23.0 jump fill start (ahead 0 ms)
+LAB   23.2 exo tracks 480,720,360,240 selected=4 adaptive=true peaks=1174,2168,745,394 kbps
+LAB   23.8 hls jump: answer 612 ms, first byte 616 ms, segment 647 ms (81497 B); conn kept 0 ms, wait 612 ms, before 0 ms, tries 1; no read cut, pool 1, open, the other open, last whole on it 0.1 s ago
+LAB   23.9 exo picture after seek 897 ms
+LAB   23.9 jump fill end 906 ms
+LAB   24.5 measured 24966 kbps
+LAB   24.6 preview drag: pack, pictures pack 2, fragment 0, none 0; ms first 669, median 669, slowest 669; line 2 requests, 11 KB
+LAB   25.3 LAB check swipe-120 PASS want=271 got=272 ready=518 ms playing=yes, moving by 1275 ms frozen=700 ms engine=exo rung=240p
+LAB   25.3 exo steer quality target=auto made=3 rungs=[720, 480, 360, 240] picks=720
+LAB   25.3 quality -> auto on the ladder (no reopen)
+LAB   25.3 measured 27497 kbps
+LAB   26.0 hls jump: answer 557 ms, first byte 562 ms, segment 708 ms (584858 B); conn kept 0 ms, wait 557 ms, before 0 ms, tries 1; no read cut, pool 1, open, the other reading, last whole on it 0.8 s ago
+LAB   26.3 line 39850 kbps, a read
+LAB   26.3 measured 39850 kbps
+LAB   27.0 LAB check quality->auto PASS want=273 got=273 ready=759 ms playing=yes, moving by 764 ms frozen=200 ms engine=exo rung=240p
+LAB   27.0 LAB tour: 720 480 360 240 original auto (menu Auto, 720p, 480p, 360p, 240p, Original)
+LAB   27.0 exo steer quality target=720 made=3 rungs=[720, 480, 360, 240] picks=720
+LAB   27.0 quality -> 720 on the ladder (no reopen)
+LAB   27.1 line 26119 kbps, a read
+LAB   27.1 measured 26119 kbps
+LAB   27.8 hls jump: answer 529 ms, first byte 580 ms, segment 739 ms (619400 B); conn kept 0 ms, wait 529 ms, before 17 ms, tries 1; a read cut, pool 1, open, the other reading, last whole on it 0.8 s ago
+LAB   28.1 line 38043 kbps, a read
+LAB   28.1 measured 38043 kbps
+LAB   28.5 LAB check tour->720 PASS want=275 got=275 ready=514 ms playing=yes, moving by 517 ms frozen=200 ms engine=exo rung=240p
+LAB   28.6 exo steer quality target=480 made=3 rungs=[720, 480, 360, 240] picks=480
+LAB   28.6 quality -> 480 on the ladder (no reopen)
+LAB   28.7 exo rung 720p 2000 kbps
+LAB   29.4 hls jump: answer 594 ms, first byte 608 ms, segment 663 ms (195413 B); conn kept 0 ms, wait 594 ms, before 0 ms, tries 1; no read cut, pool 1, open, the other lost (hung up, 0.0 s ago), last whole on it 0.7 s ago
+LAB cpu app 90% · 9.1fps · b90 3.1 r90 5.7 ms · late 1 · 60 Hz · gap 16 · .innocent.media 33% | ExoPlayer:Playb 10% | DartWorker 9% | MediaCodec_loop 7% | HwBinder:26050_ 6% | flutter-worker- 5%
+LAB   29.7 measured 38479 kbps
+LAB   30.3 LAB check tour->480 PASS want=276 got=277 ready=761 ms playing=yes, moving by 765 ms frozen=200 ms engine=exo rung=720p
+LAB   30.3 exo steer quality target=360 made=3 rungs=[720, 480, 360, 240] picks=360
+LAB   30.3 quality -> 360 on the ladder (no reopen)
+LAB   30.4 hls: 360p playlist, 444 segments
+LAB   30.5 line 8854 kbps, a read
+LAB   30.7 exo rung 480p 1000 kbps
+LAB   31.6 hls jump: answer 945 ms, first byte 1050 ms, segment 1113 ms (189173 B); conn kept 0 ms, wait 945 ms, before 0 ms, tries 1; no read cut, pool 1, open, the other reading, last whole on it 0.7 s ago
+LAB   31.8 LAB check tour->360 PASS want=278 got=278 ready=507 ms playing=yes, moving by 513 ms frozen=201 ms engine=exo rung=480p
+LAB   31.8 exo steer quality target=240 made=3 rungs=[720, 480, 360, 240] picks=240
+LAB   31.8 quality -> 240 on the ladder (no reopen)
+LAB   32.1 line 25930 kbps, a read
+LAB   32.1 measured 25930 kbps
+LAB   32.7 exo rung 240p 300 kbps
+LAB   33.3 LAB check tour->240 PASS want=279 got=280 ready=511 ms playing=yes, moving by 516 ms frozen=200 ms engine=exo rung=240p
+LAB   33.3 renewal: copies from the grant held 27 s
+LAB   33.4 stream lanes=6 peak=window
+LAB   33.4 stream cache: a new film, sealed
+LAB   34.6 stream index 0.7 MB at 0.0 MB
+LAB   36.5 quality -> original at 284s
+LAB   36.5 open file (exo) start=284s autoplay=true
+LAB   36.6 jump fill start (ahead 0 ms)
+LAB   36.6 open ok
+LAB   36.8 exo tracks 818 selected=1 adaptive=false peaks=9989 kbps
+LAB   37.2 exo rung 818p 9989 kbps
+LAB   39.2 measured 8367 kbps
+LAB cpu app 58% · 17.4fps · b90 0.9 r90 4.6 ms · late 1 · 60 Hz · gap 17 · .innocent.media 23% | DartWorker 8% | HwBinder:26050_ 6% | dart:io EventHa 3% | HeapTaskDaemon 2% | flutter-worker- 2%
+LAB   41.2 measured 23737 kbps
+LAB   41.2 jump fill end 4612 ms
+LAB   42.6 LAB check tour->original PASS want=281 got=284 ready=8293 ms playing=yes, moving by 8303 ms frozen=5000 ms engine=exo rung=818p
+LAB hls start +0 ms: register
+LAB   42.7 stream lanes=6 peak=window
+LAB hls start +12 ms: rungs registered
+LAB hls start +13 ms: 480p head asked
+LAB   42.7 quality -> auto at 285s
+LAB   42.7 open ladder (exo) start=285s autoplay=true rung=auto first=480
+LAB   42.8 jump fill start (ahead 0 ms)
+LAB   42.8 open ok
+LAB   42.8 measured 32829 kbps
+LAB hls start +153 ms: master asked
+LAB   42.8 stream stretch 15.1 MB in 5651 ms lanes=6
+LAB   43.4 stream index 0.0 MB at 0.0 MB
+LAB hls start +797 ms: 480p length checked
+LAB hls start +797 ms: 480p head/init asked
+LAB hls start +803 ms: 480p head/init in
+LAB hls start +804 ms: 480p index
+LAB   43.5 hls: 480p index, 444 segments, average 912, peak 2s 1591, 10s 1224, 20s 1174 kbps
+LAB hls start +805 ms: master served
+LAB hls start +810 ms: 480p playlist asked
+LAB   43.5 hls: 480p playlist, 444 segments
+LAB hls start +812 ms: 360p head asked
+LAB hls start +812 ms: 720p head asked
+LAB hls start +818 ms: 480p playlist served
+LAB hls start +864 ms: 480p head/init asked
+LAB   43.5 exo tracks 480,720,360,240 selected=4 adaptive=true peaks=1174,2168,745,394 kbps
+LAB hls start +866 ms: 480p head/init in
+LAB hls start +874 ms: 480p segment asked
+LAB hls start +886 ms: 480p segment in
+LAB   43.5 hls start (ms): rungs registered 12, 480p head asked 13, master asked 153, 480p length checked 797, 480p head/init asked 797, 480p head/init in 803, 480p index 804, master served 805, 480p playlist asked 810, 360p head asked 812, 720p head asked 812, 480p playlist served 818, 480p segment asked 874, 480p segment in 886
+LAB   43.6 exo rung 480p 1000 kbps
+LAB hls start +967 ms: 480p segment asked
+LAB hls start +979 ms: 480p segment in
+LAB hls start +985 ms: 720p playlist asked
+LAB   43.8 jump fill end 1036 ms
+LAB   44.0 stream index 0.0 MB at 0.0 MB
+LAB hls start +1384 ms: 360p head/init asked
+LAB hls start +1387 ms: 360p head/init in
+LAB hls start +1388 ms: 360p index
+LAB   44.0 hls: 360p index, 444 segments, average 578, peak 2s 976, 10s 754, 20s 725 kbps
+LAB   44.1 stream index 0.0 MB at 0.0 MB
+LAB hls start +1495 ms: 720p head/init asked
+LAB hls start +1499 ms: 720p head/init in
+LAB hls start +1500 ms: 720p index
+LAB   44.2 hls: 720p index, 444 segments, average 1683, peak 2s 3052, 10s 2317, 20s 2212 kbps
+LAB   44.2 hls: 720p playlist, 444 segments
+LAB hls start +1504 ms: 720p playlist served
+LAB hls start +1549 ms: 720p head/init asked
+LAB hls start +1551 ms: 720p head/init in
+LAB hls start +1559 ms: 720p segment asked
+LAB   44.7 hls jump: answer 328 ms, first byte 344 ms, segment 499 ms (535541 B); conn kept 0 ms, wait 327 ms, before 0 ms, tries 1; no read cut, pool 1, never, the other never, last whole on it never
+LAB hls start +2060 ms: 720p segment in
+LAB hls start +2066 ms: 720p segment asked
+LAB hls start +2226 ms: 720p segment in
+LAB hls start +2233 ms: 720p segment asked
+LAB   44.9 exo rung 720p 2000 kbps
+LAB hls start +2358 ms: 720p segment in
+LAB hls start +2364 ms: 720p segment asked
+LAB   45.1 measured 31418 kbps
+LAB hls start +2766 ms: 720p segment in
+LAB hls start +2778 ms: 720p segment asked
+LAB hls start +2907 ms: 720p segment in
+LAB hls start +2916 ms: 720p segment asked
+LAB   45.6 line 34492 kbps, a read
+LAB hls start +2960 ms: 720p segment in
+LAB hls start +2966 ms: 720p segment asked
+LAB hls start +2985 ms: 720p segment in
+LAB hls start +2992 ms: 720p segment asked
+LAB hls start +3014 ms: 720p segment in
+LAB hls start +3021 ms: 720p segment asked
+LAB hls start +3052 ms: 720p segment in
+LAB hls start +3057 ms: 720p segment asked
+LAB hls start +3085 ms: 720p segment in
+LAB   45.8 LAB check tour->auto PASS want=285 got=286 ready=1907 ms playing=yes, moving by 2162 ms frozen=976 ms engine=exo rung=720p
+LAB   46.2 LAB check preview-far PASS at=666 bytes=2486 ms=366
+LAB   46.2 LAB check preview-again PASS at=666 bytes=2486 ms=0
+LAB   46.2 hls jump: answer 290 ms, first byte 298 ms, segment 419 ms (386999 B); conn kept 0 ms, wait 290 ms, before 0 ms, tries 1; no read cut, pool 2, open, the other open, last whole on it 0.2 s ago
+LAB   46.5 LAB check preview-next PASS at=674 bytes=2819 ms=322
+LAB   46.5 jump fill start (ahead 0 ms)
+LAB   47.0 line 14866 kbps, a read
+LAB   47.0 measured 14866 kbps
+LAB   47.6 exo picture after seek 1147 ms
+LAB   47.6 exo landing picture held 1026 ms, first frame
+LAB   47.8 hls jump: answer 568 ms, first byte 629 ms, segment 812 ms (472370 B); conn kept 0 ms, wait 568 ms, before 18 ms, tries 1; a read cut, pool 1, open, the other reading, last whole on it 0.4 s ago
+LAB   47.8 jump fill end 1290 ms
+LAB   48.0 preview drag: pack, pictures pack 3, fragment 0, none 0; ms first 366, median 322, slowest 366; line 2 requests, 5 KB
+LAB   48.1 line 30012 kbps, a read
+LAB   48.1 measured 30012 kbps
+LAB   49.0 measured 29330 kbps
+LAB cpu app 103% · 20.3fps · b90 1.1 r90 4.6 ms · 60 Hz · gap 16 · .innocent.media 43% | DartWorker 14% | MediaCodec_loop 6% | dart:io EventHa 6% | ExoPlayer:Playb 6% | flutter-worker- 6%
+LAB   49.8 LAB check far-jump PASS want=666 got=666 ready=2262 ms playing=yes, moving by 2266 ms frozen=1200 ms engine=exo rung=720p
+LAB   49.8 LAB check landing PASS held 1026 ms, first frame
+LAB   49.8 LAB check back SKIP (no trip to the home screen)
+LAB   49.8 LAB check summary pass=16 fail=0
+LAB   49.8 LAB proxy upstream 65 requests 54.2 MB (1.20 a MB), steps back 0, handed over 0, bind {ok: 73}
+LAB   49.8 jump fill start (ahead 0 ms)
+LAB   49.9 measured 25914 kbps
+LAB   50.5 hls jump: answer 568 ms, first byte 600 ms, segment 658 ms (184322 B); conn kept 0 ms, wait 568 ms, before 12 ms, tries 1; a read cut, pool 2, open, the other reading, last whole on it 0.8 s ago
+LAB   50.5 exo picture after seek 738 ms
+LAB   50.6 jump fill end 792 ms
+LAB   50.9 measured 32704 kbps
+LAB   51.8 measured 27730 kbps
+LAB   52.8 measured 26630 kbps
+LAB   53.7 measured 27103 kbps
+LAB   54.6 measured 28292 kbps
+LAB cpu app 65% · 2.9fps · b90 0.9 r90 5.4 ms · 60 Hz · gap 16 · .innocent.media 19% | MediaCodec_loop 11% | ExoPlayer:Playb 10% | HwBinder:26050_ 6% | flutter-worker- 5% | dart:io EventHa 3%
+LAB   68.6 video ? ?x? hwdec=?(?) vo=? surf=producer fps=? drop=?/? thr=4
+LAB cpu app 34% · 0.0fps · MediaCodec_loop 11% | ExoPlayer:Playb 10% | HwBinder:26050_ 6% | ExoPlayer:Media 3% | .innocent.media 1% | binder 1%
+LAB   72.1 LAB autojump 1/6 at=0.10 want=88 got=89 frozen_ms=911 ready_ms=2331 before=720 first=720 low_ms=0 back_ms=0 stall_ms=205 mean=720 rule=spare-on conn=kept conn_ms=0 wait_ms=568 tcp_ms=-1 tls_ms=-1 answer_ms=568 seg_ms=658 cut=1 idle_ms=850 pool=2 state=open other=reading
+LAB   72.1 jump fill start (ahead 0 ms)
+LAB   72.8 fg stream: watching
+LAB   72.9 exo picture after seek 736 ms
+LAB   73.0 hls jump: answer 576 ms, first byte 614 ms, segment 777 ms (543489 B); conn kept 0 ms, wait 576 ms, before 0 ms, tries 1; no read cut, pool 2, open, the other open, last whole on it 17.6 s ago
+LAB   73.0 jump fill end 869 ms
+LAB   73.3 measured 33961 kbps
+LAB   74.0 line 37701 kbps, a read
+LAB   74.0 measured 37701 kbps
+LAB   75.5 measured 36873 kbps
+LAB   76.4 measured 32451 kbps
+LAB   78.5 line 10100 kbps, a read
+LAB   78.5 measured 10100 kbps
+LAB   79.3 line 34450 kbps, a read
+LAB   79.3 measured 34450 kbps
+LAB cpu app 85% · 3.3fps · b90 0.8 r90 5.9 ms · late 1 · 60 Hz · gap 16 · .innocent.media 28% | MediaCodec_loop 11% | ExoPlayer:Playb 9% | DartWorker 8% | HwBinder:26050_ 6% | flutter-worker- 6%
+LAB   80.1 measured 36314 kbps
+LAB   80.8 measured 39290 kbps
+LAB cpu app 43% · 0.0fps · MediaCodec_loop 12% | ExoPlayer:Playb 11% | .innocent.media 7% | HwBinder:26050_ 6% | ExoPlayer:Media 3% | binder 1%
+LAB   93.5 LAB autojump 2/6 at=0.20 want=177 got=178 frozen_ms=708 ready_ms=1318 before=720 first=720 low_ms=0 back_ms=0 stall_ms=205 mean=720 rule=spare-off conn=kept conn_ms=0 wait_ms=576 tcp_ms=-1 tls_ms=-1 answer_ms=576 seg_ms=777 cut=0 idle_ms=17594 pool=2 state=open other=open
+LAB   93.5 jump fill start (ahead 0 ms)
+LAB   94.1 fg stream: watching
+LAB   94.2 exo picture after seek 718 ms
+LAB   94.3 hls jump: answer 568 ms, first byte 628 ms, segment 773 ms (467054 B); conn kept 0 ms, wait 568 ms, before 0 ms, tries 1; no read cut, pool 2, open, the other open, last whole on it 12.7 s ago
+LAB   94.3 jump fill end 858 ms
+LAB   94.7 measured 27235 kbps
+LAB   95.6 measured 31775 kbps
+LAB   97.8 line 9005 kbps, a read
+LAB   97.8 measured 9005 kbps
+LAB   98.7 line 29959 kbps, a read
+LAB   98.7 measured 29959 kbps
+LAB   99.5 measured 33026 kbps
+LAB cpu app 73% · 3.2fps · b90 0.9 r90 6.9 ms · late 1 · 60 Hz · gap 16 · .innocent.media 22% | MediaCodec_loop 11% | ExoPlayer:Playb 9% | DartWorker 7% | HwBinder:26050_ 6% | flutter-worker- 6%
+LAB  100.3 measured 29852 kbps
+LAB  101.2 measured 28532 kbps
+LAB  102.1 measured 29641 kbps
+LAB cpu app 55% · 0.0fps · MediaCodec_loop 12% | .innocent.media 12% | ExoPlayer:Playb 11% | HwBinder:26050_ 7% | ExoPlayer:Media 3% | flutter-worker- 3%
+LAB  113.8 LAB autojump 3/6 at=0.63 want=559 got=560 frozen_ms=607 ready_ms=307 before=720 first=720 low_ms=0 back_ms=0 stall_ms=204 mean=720 rule=spare-on conn=kept conn_ms=0 wait_ms=568 tcp_ms=-1 tls_ms=-1 answer_ms=568 seg_ms=773 cut=0 idle_ms=12722 pool=2 state=open other=open
+LAB  113.8 jump fill start (ahead 0 ms)
+LAB  114.6 fg stream: watching
+LAB  114.6 exo picture after seek 841 ms
+LAB  114.8 hls jump: answer 554 ms, first byte 725 ms, segment 913 ms (519950 B); conn kept 0 ms, wait 554 ms, before 0 ms, tries 1; no read cut, pool 1, open, the other open, last whole on it 11.8 s ago
+LAB  114.8 jump fill end 992 ms
+LAB  115.1 measured 24892 kbps
+LAB  116.5 line 15753 kbps, a read
+LAB  116.5 measured 15753 kbps
+LAB  117.5 line 22550 kbps, a read
+LAB  117.5 measured 22550 kbps
+LAB cpu app 63% · 4.0fps · b90 0.8 r90 4.4 ms · 60 Hz · gap 16 · .innocent.media 18% | MediaCodec_loop 11% | ExoPlayer:Playb 9% | HwBinder:26050_ 6% | DartWorker 5% | flutter-worker- 3%
+LAB  119.8 line 8542 kbps, a read
+LAB  119.8 measured 8542 kbps
+LAB  122.2 measured 8120 kbps
+LAB  123.1 line 25040 kbps, a read
+LAB  123.1 measured 25040 kbps
+LAB  125.4 line 8551 kbps, a read
+LAB  125.4 measured 8551 kbps
+LAB  126.3 line 26886 kbps, a read
+LAB  126.3 measured 26886 kbps
+LAB cpu app 66% · 0.0fps · .innocent.media 18% | MediaCodec_loop 12% | ExoPlayer:Playb 10% | HwBinder:26050_ 6% | DartWorker 6% | flutter-worker- 4%
+LAB  135.2 LAB autojump 4/6 at=0.54 want=479 got=480 frozen_ms=909 ready_ms=1318 before=720 first=720 low_ms=0 back_ms=0 stall_ms=205 mean=720 rule=spare-off conn=kept conn_ms=0 wait_ms=554 tcp_ms=-1 tls_ms=-1 answer_ms=554 seg_ms=913 cut=0 idle_ms=11796 pool=1 state=open other=open
+LAB  135.2 jump fill start (ahead 0 ms)
+LAB  137.1 fg stream: watching
+LAB  137.2 hls jump: answer 1154 ms, first byte 1872 ms, segment 2006 ms (271976 B); conn kept 0 ms, wait 1154 ms, before 0 ms, tries 1; no read cut, pool 2, open, the other open, last whole on it 8.9 s ago
+LAB  137.2 exo picture after seek 2056 ms
+LAB  137.2 jump fill end 2088 ms
+LAB  137.6 line 13015 kbps, a read
+LAB  137.6 measured 13015 kbps
+LAB  139.2 measured 13179 kbps
+LAB cpu app 53% · 10.6fps · b90 1.2 r90 4.9 ms · 60 Hz · gap 16 · .innocent.media 13% | MediaCodec_loop 10% | ExoPlayer:Playb 9% | HwBinder:26050_ 5% | DartWorker 3% | ExoPlayer:Media 2%
+LAB  141.4 line 8919 kbps, a read
+LAB  141.4 measured 8919 kbps
+LAB  142.3 line 27369 kbps, a read
+LAB  142.3 measured 27369 kbps
+LAB cpu app 45% · 0.0fps · MediaCodec_loop 12% | ExoPlayer:Playb 9% | .innocent.media 9% | HwBinder:26050_ 7% | ExoPlayer:Media 3% | flutter-worker- 2%
+LAB  155.5 LAB autojump 5/6 at=0.83 want=737 got=738 frozen_ms=1818 ready_ms=308 before=720 first=720 low_ms=0 back_ms=0 stall_ms=204 mean=720 rule=spare-on conn=kept conn_ms=0 wait_ms=1154 tcp_ms=-1 tls_ms=-1 answer_ms=1154 seg_ms=2006 cut=0 idle_ms=8893 pool=2 state=open other=open
+LAB  155.5 jump fill start (ahead 0 ms)
+LAB  156.2 fg stream: watching
+LAB  156.3 exo picture after seek 819 ms
+LAB  156.3 hls jump: answer 547 ms, first byte 598 ms, segment 750 ms (533328 B); conn kept 0 ms, wait 547 ms, before 0 ms, tries 1; no read cut, pool 1, open, the other open, last whole on it 13.3 s ago
+LAB  156.4 jump fill end 864 ms
+LAB  156.6 measured 34100 kbps
+LAB  157.4 line 35772 kbps, a read
+LAB  157.4 measured 35772 kbps
+LAB  158.2 measured 34450 kbps
+LAB  159.0 measured 36873 kbps
+LAB cpu app 66% · 3.3fps · b90 1.5 r90 5.7 ms · 60 Hz · gap 16 · .innocent.media 19% | MediaCodec_loop 11% | ExoPlayer:Playb 9% | HwBinder:26050_ 6% | DartWorker 5% | flutter-worker- 4%
+LAB  159.7 measured 34239 kbps
+LAB  160.5 measured 35025 kbps
+LAB  161.2 measured 37200 kbps
+LAB cpu app 47% · 0.0fps · MediaCodec_loop 12% | .innocent.media 9% | ExoPlayer:Playb 9% | HwBinder:26050_ 6% | ExoPlayer:Media 3% | flutter-worker- 2%
+LAB  177.0 LAB autojump 6/6 at=0.93 want=825 got=826 frozen_ms=608 ready_ms=1524 before=720 first=720 low_ms=0 back_ms=0 stall_ms=207 mean=720 rule=spare-off conn=kept conn_ms=0 wait_ms=547 tcp_ms=-1 tls_ms=-1 answer_ms=547 seg_ms=750 cut=0 idle_ms=13280 pool=1 state=open other=open
+LAB  177.0 LAB autojump done
+LAB cpu app 35% · 0.0fps · MediaCodec_loop 12% | ExoPlayer:Playb 10% | HwBinder:26050_ 7% | ExoPlayer:Media 3% | binder 1% | .innocent.media 1%
+LAB cpu app 34% · 0.0fps · MediaCodec_loop 12% | ExoPlayer:Playb 9% | HwBinder:26050_ 7% | ExoPlayer:Media 3% | binder 1%
+LAB cpu app 34% · 0.0fps · MediaCodec_loop 12% | ExoPlayer:Playb 9% | HwBinder:26050_ 7% | ExoPlayer:Media 3% | binder 1%
+LAB cpu app 33% · 0.0fps · MediaCodec_loop 12% | ExoPlayer:Playb 9% | HwBinder:26050_ 7% | ExoPlayer:Media 3% | binder 1%
+LAB  218.5 wakelock playing=false bg=false priv=false pos=271201ms
+LAB cpu app 29% · 0.2fps · b90 1.7 r90 5.3 ms · 60 Hz · gap 21 · MediaCodec_loop 10% | ExoPlayer:Playb 8% | HwBinder:26050_ 6% | ExoPlayer:Media 2% | .innocent.media 1% | binder 1%
+LAB cpu app 1% · 0.0fps · .innocent.media 1%
+LAB cpu app 1% · 0.0fps · -
+LAB cpu app 2% · 0.0fps · .innocent.media 1%
+LAB cpu app 1% · 0.0fps · -
+LAB cpu app 1% · 0.0fps · -
+LAB cpu app 1% · 0.0fps · -
+LAB cpu app 1% · 0.0fps · .innocent.media 1%
+LAB cpu app 1% · 0.0fps · -
+LAB cpu app 2% · 0.0fps · .innocent.media 1%
+LAB cpu app 1% · 0.0fps · -
+LAB cpu app 1% · 0.0fps · -
